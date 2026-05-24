@@ -1,0 +1,60 @@
+﻿<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stima kit solare | SinoSolar Kitworks</title>
+  <link rel="stylesheet" href="../styles/site.css">
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html"><img class="brand-logo" src="../assets/logo.svg" alt="" decoding="async"><span>SinoSolar Kitworks<small>Supporto alla fornitura solare</small></span></a>
+      <nav class="nav-links" aria-label="Navigazione principale"><a href="index.html">Home</a><a href="solar-kits.html">Kit solari</a><a href="products.html">Prodotti</a><a class="active" href="estimator.html">Stima</a><a href="how-it-works.html">Come funziona</a><span class="lang-switch" aria-label="Lingua"><a href="../estimator.html">EN</a><span>/</span><span class="lang-current">IT</span></span></nav>
+      <div class="nav-actions"><a class="btn btn-secondary" href="estimator.html">Stima</a><a class="btn btn-primary" href="contact.html">Richiedi preventivo</a></div>
+      <button class="menu-toggle" type="button" aria-label="Apri menu"><span class="menu-lines"></span></button>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero"><div class="container"><span class="eyebrow">Stima preliminare</span><h1>Stima un kit solare dall'area utile del tetto</h1><p class="lead">Questo strumento usa una regola semplice: 1 kW corrisponde circa a 5 mq di area utile del tetto. I risultati sono stime preliminari, non un preventivo formale.</p></div></section>
+    <section class="section">
+      <div class="container estimator-layout">
+        <form class="card" data-estimator-form>
+          <h2>Dati del progetto</h2>
+          <p class="lead">Aggiungi le informazioni base. La stima si aggiorna automaticamente.</p>
+          <div class="grid grid-2">
+            <div class="field"><label for="address">Posizione del progetto</label><input id="address" name="address" placeholder="Posizione del progetto"></div>
+            <div class="field"><label for="roofArea">Area utile del tetto, mq</label><input id="roofArea" name="roofArea" type="number" min="0" value="50"></div>
+            <div class="field"><label for="roofType">Tipo di tetto</label><select id="roofType" name="roofType"><option value="tile">Tetto residenziale in tegole</option><option value="flat">Tetto piano in cemento</option><option value="metal">Tetto in lamiera metallica</option><option value="other">Altro / sconosciuto</option></select></div>
+            <div class="field"><label for="monthlyUse">Consumo elettrico mensile, kWh</label><input id="monthlyUse" name="monthlyUse" type="number" min="0" value="650"></div>
+            <div class="field"><label for="storage">Accumulo batteria</label><select id="storage" name="storage"><option value="no">Non richiesto ora</option><option value="yes">Predisposto o incluso</option></select></div>
+            <div class="field"><label for="phase">Tipo di rete</label><select id="phase" name="phase"><option>Sconosciuto</option><option>Monofase</option><option>Trifase</option></select></div>
+          </div>
+          <button class="btn btn-primary" type="submit">Aggiorna stima</button>
+        </form>
+        <aside class="card result-card">
+          <span class="eyebrow">Stima preliminare</span>
+          <h2>Fotografia del sistema</h2>
+          <p class="notice">Solo per una prima discussione. La selezione finale dei prodotti deve essere verificata da un installatore locale qualificato o da un tecnico per il mercato del progetto.</p>
+          <div class="result-grid">
+            <div class="metric"><span>Taglia stimata</span><strong data-system-size>0 kW</strong></div>
+            <div class="metric"><span>Numero pannelli</span><strong data-panel-count>0</strong></div>
+            <div class="metric"><span>Guida produzione mensile</span><strong data-yield>0 kWh/mo</strong></div>
+            <div class="metric"><span>Copertura consumi</span><strong data-coverage>Aggiungi consumo</strong></div>
+          </div>
+          <h3>Suggerimento inverter</h3>
+          <p data-inverter>Inverter di stringa monofase, classe 3-6 kW</p>
+          <h3>Lista materiali base</h3>
+          <ul class="material-list" data-material-list></ul>
+        </aside>
+      </div>
+    </section>
+    <section class="cta request-cta"><div class="container"><div class="request-cta-head"><h2>Richiedi una lista materiali di progetto</h2><p>Inviaci posizione del tetto, tipo di tetto e area utile. Prepareremo una struttura prodotto preliminare e una lista materiali da discutere con il tuo installatore locale.</p></div><div class="request-cta-grid"><aside class="request-card contact-details-card"><h3>Dettagli di contatto</h3><dl class="contact-details"><div><dt>Telefono</dt><dd>+39 3425751557</dd></div><div><dt>WhatsApp</dt><dd>+39 3425751557</dd></div><div><dt>Email</dt><dd>dihanmilano@gmail.com</dd></div><div><dt>Sede</dt><dd>Lombardia &middot; Milano</dd></div><div><dt>Orari</dt><dd>Luned&igrave;&ndash;Domenica 7:00&ndash;20:00</dd></div></dl></aside><form class="request-card quick-request-card" data-static-form><h3>Richiesta rapida</h3><p>Per ora, il modulo apre una bozza email con i dettagli del progetto. L&rsquo;invio diretto potr&agrave; essere collegato in seguito.</p><div class="request-form-grid"><div class="field"><label for="estimator-name">Nome / Azienda</label><input id="estimator-name" name="name"></div><div class="field"><label for="estimator-phone">Telefono / WhatsApp</label><input id="estimator-phone" name="phone"></div><div class="field"><label for="estimator-location">Posizione del progetto</label><input id="estimator-location" name="location"></div><div class="field"><label for="estimator-roof">Tipo di tetto</label><select id="estimator-roof" name="roof"><option>Tetto residenziale in tegole</option><option>Tetto piano</option><option>Tetto metallico</option></select></div><div class="field"><label for="estimator-area">Area utile del tetto</label><input id="estimator-area" name="area"></div><div class="field request-submit-field"><button class="btn btn-primary" type="submit">Invia richiesta</button></div></div><p data-form-message class="form-note"></p></form></div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-grid"><span>&copy; 2026 SinoSolar Kitworks</span><span class="footer-tagline">Kit fotovoltaici per l'Europa</span></div></footer>
+  <script src="../scripts/main.js?v=625w2"></script>
+</body>
+</html>
+
+

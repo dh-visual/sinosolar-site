@@ -1,0 +1,60 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solar Kit Estimator | SinoSolar Kitworks</title>
+  <link rel="stylesheet" href="styles/site.css">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/logo.svg" alt="" decoding="async"><span>SinoSolar Kitworks<small>Solar Sourcing Support</small></span></a>
+      <nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="solar-kits.html">Solar Kits</a><a href="products.html">Products</a><a class="active" href="estimator.html">Estimator</a><a href="how-it-works.html">How It Works</a><span class="lang-switch" aria-label="Language"><span class="lang-current">EN</span><span>/</span><a href="it/estimator.html">IT</a></span></nav>
+      <div class="nav-actions"><a class="btn btn-secondary" href="estimator.html">Estimate</a><a class="btn btn-primary" href="contact.html">Request Quote</a></div>
+      <button class="menu-toggle" type="button" aria-label="Open menu"><span class="menu-lines"></span></button>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero"><div class="container"><span class="eyebrow">Preliminary estimator</span><h1>Estimate a solar kit from usable roof area</h1><p class="lead">This tool uses a simple rule: 1 kW is approximately 5 sqm of usable roof area. Results are preliminary estimates, not a formal quotation.</p></div></section>
+    <section class="section" id="estimator">
+      <div class="container estimator-layout">
+        <form class="card" data-estimator-form>
+          <h2>Project inputs</h2>
+          <p class="lead">Add the basics. The estimate updates automatically.</p>
+          <div class="grid grid-2">
+            <div class="field"><label for="address">Project location</label><input id="address" name="address" placeholder="Project location"></div>
+            <div class="field"><label for="roofArea">Usable roof area, sqm</label><input id="roofArea" name="roofArea" type="number" min="0" value="50"></div>
+            <div class="field"><label for="roofType">Roof type</label><select id="roofType" name="roofType"><option value="tile">Residential tile roof</option><option value="flat">Flat concrete roof</option><option value="metal">Metal sheet roof</option><option value="other">Other / unknown</option></select></div>
+            <div class="field"><label for="monthlyUse">Monthly electricity use, kWh</label><input id="monthlyUse" name="monthlyUse" type="number" min="0" value="650"></div>
+            <div class="field"><label for="storage">Battery storage</label><select id="storage" name="storage"><option value="no">Not required now</option><option value="yes">Battery-ready or included</option></select></div>
+            <div class="field"><label for="phase">Grid type</label><select id="phase" name="phase"><option>Unknown</option><option>Single-phase</option><option>Three-phase</option></select></div>
+          </div>
+          <button class="btn btn-primary" type="submit">Refresh Estimate</button>
+        </form>
+        <aside class="card result-card">
+          <span class="eyebrow">Preliminary estimate</span>
+          <h2>System snapshot</h2>
+          <p class="notice">For early discussion only. Final product selection must be checked by a qualified local installer or engineer for the project market.</p>
+          <div class="result-grid">
+            <div class="metric"><span>Estimated size</span><strong data-system-size>0 kW</strong></div>
+            <div class="metric"><span>Panel count</span><strong data-panel-count>0</strong></div>
+            <div class="metric"><span>Monthly yield guide</span><strong data-yield>0 kWh/mo</strong></div>
+            <div class="metric"><span>Use coverage</span><strong data-coverage>Add use</strong></div>
+          </div>
+          <h3>Inverter suggestion</h3>
+          <p data-inverter>Single-phase string inverter, 3-6 kW class</p>
+          <h3>Basic material list</h3>
+          <ul class="material-list" data-material-list></ul>
+        </aside>
+      </div>
+    </section>
+    <section class="cta request-cta"><div class="container"><div class="request-cta-head"><h2>Request a Project Material List</h2><p>Send us your roof location, roof type and usable area. We will prepare a preliminary product structure and material list for discussion with your local installer.</p></div><div class="request-cta-grid"><aside class="request-card contact-details-card"><h3>Contact Details</h3><dl class="contact-details"><div><dt>Phone</dt><dd>+39 3425751557</dd></div><div><dt>WhatsApp</dt><dd>+39 3425751557</dd></div><div><dt>Email</dt><dd>dihanmilano@gmail.com</dd></div><div><dt>Location</dt><dd>Lombardy · Milan</dd></div><div><dt>Working hours</dt><dd>Monday–Sunday 7:00–20:00</dd></div></dl></aside><form class="request-card quick-request-card" data-static-form><h3>Quick Request</h3><p>For now, this form opens an email draft with your project details. Direct form submission can be connected later.</p><div class="request-form-grid"><div class="field"><label for="estimator-name">Name / Company</label><input id="estimator-name" name="name"></div><div class="field"><label for="estimator-phone">Phone / WhatsApp</label><input id="estimator-phone" name="phone"></div><div class="field"><label for="estimator-location">Project location</label><input id="estimator-location" name="location"></div><div class="field"><label for="estimator-roof">Roof type</label><select id="estimator-roof" name="roof"><option>Residential tile roof</option><option>Flat roof</option><option>Metal roof</option></select></div><div class="field"><label for="estimator-area">Usable roof area</label><input id="estimator-area" name="area"></div><div class="field request-submit-field"><button class="btn btn-primary" type="submit">Submit Request</button></div></div><p data-form-message class="form-note"></p></form></div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-grid"><span>&copy; 2026 SinoSolar Kitworks</span><span class="footer-tagline">Solar Product Kits for Europe</span></div></footer>
+  <script src="scripts/main.js?v=625w2"></script>
+</body>
+</html>
+
+
