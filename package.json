@@ -1,0 +1,12 @@
+{
+  "name": "sinosolar-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python scripts/build_production.py",
+    "test:cloud": "node --test tests/cloud.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1"
+  }
+}

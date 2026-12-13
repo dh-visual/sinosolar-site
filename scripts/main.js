@@ -1,15 +1,38 @@
 const header = document.querySelector(".site-header");
 const toggle = document.querySelector(".menu-toggle");
 
-if (toggle && header) {
-  toggle.addEventListener("click", () => {
-    header.classList.toggle("open");
-  });
-}
-
 const estimatorForm = document.querySelector("[data-estimator-form]");
 const homeEstimatorForm = document.querySelector("[data-home-estimator-form]");
 const isItalian = document.documentElement.lang === "it";
+
+if (toggle && header) {
+  const nav = header.querySelector(".nav-links");
+  const quoteLink = document.createElement("a");
+  quoteLink.className = "mobile-quote";
+  quoteLink.href = "contact.html";
+  quoteLink.textContent = isItalian ? "Richiedi preventivo ↗" : "Request a Quote ↗";
+  nav?.append(quoteLink);
+  function setMenu(open) {
+    header.classList.toggle("open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", isItalian ? (open ? "Chiudi menu" : "Apri menu") : (open ? "Close menu" : "Open menu"));
+  }
+  toggle.addEventListener("click", () => setMenu(!header.classList.contains("open")));
+  header.querySelectorAll(".nav-links a").forEach((link) => link.addEventListener("click", () => setMenu(false)));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && header.classList.contains("open")) {
+      setMenu(false);
+      toggle.focus();
+    }
+  });
+  document.addEventListener("click", (event) => {
+    if (!header.contains(event.target)) setMenu(false);
+  });
+  header.addEventListener("focusout", (event) => {
+    if (!header.contains(event.relatedTarget)) setMenu(false);
+  });
+  window.matchMedia("(min-width: 1051px)").addEventListener("change", () => setMenu(false));
+}
 
 function roofFactor(type) {
   if (type === "flat") return 0.86;
@@ -155,6 +178,24 @@ function pageSource() {
 }
 
 quoteForms.forEach((form) => {
+  const productReference = new URLSearchParams(window.location.search).get("product");
+  if (productReference) {
+    const group = document.createElement("div");
+    group.className = "field selected-product-field";
+    const productInput = document.createElement("input");
+    productInput.name = "product";
+    productInput.id = "request-product-reference";
+    productInput.value = productReference.slice(0, 180);
+    productInput.readOnly = true;
+    const productLabel = document.createElement("label");
+    productLabel.htmlFor = productInput.id;
+    productLabel.textContent = isItalian ? "Prodotto di riferimento" : "Product reference";
+    group.append(productLabel, productInput);
+    const grid = form.querySelector(".request-form-grid");
+    if (grid) grid.before(group);
+    else form.prepend(group);
+    form.id = "project-request";
+  }
   const intro = form.querySelector("h3 + p");
   const name = form.querySelector("[name='name']");
   const phone = form.querySelector("[name='phone']");
@@ -164,12 +205,12 @@ quoteForms.forEach((form) => {
 
   if (intro) {
     intro.textContent = isItalian
-      ? "Per ora, il modulo apre una bozza email con i dettagli del progetto. L'invio diretto potr\u00e0 essere collegato in seguito."
-      : "For now, this form opens an email draft with your project details. Direct form submission can be connected later.";
+      ? "Condividi i dettagli del progetto per preparare la richiesta via email."
+      : "Share a few project details to prepare your email request.";
   }
 
-  if (name) name.required = true;
-  if (location) location.required = true;
+  if (name) { name.required = true; name.autocomplete = "name"; }
+  if (location) { location.required = true; location.autocomplete = "address-level2"; }
   if (roof) roof.required = true;
 
   if (phone) {
@@ -203,11 +244,40 @@ quoteForms.forEach((form) => {
     area.min = "1";
     area.step = "1";
     area.inputMode = "numeric";
-    area.placeholder = "e.g. 80";
+    area.placeholder = isItalian ? "Es. 80" : "e.g. 80";
     area.addEventListener("input", () => {
       area.value = digitsOnly(area.value);
     });
   }
+
+  function requestDetails() {
+    const data = new FormData(form);
+    return [
+      ...(data.get("product") ? [`${isItalian ? "Prodotto di riferimento" : "Product reference"}: ${data.get("product")}`] : []),
+      `${isItalian ? "Nome / Azienda" : "Name / Company"}: ${data.get("name") || ""}`,
+      `${isItalian ? "Telefono / WhatsApp" : "Phone / WhatsApp"}: ${data.get("countryCode") || ""} ${data.get("phone") || ""}`,
+      `${isItalian ? "Posizione del progetto" : "Project location"}: ${data.get("location") || ""}`,
+      `${isItalian ? "Tipo di tetto" : "Roof type"}: ${data.get("roof") || ""}`,
+      `${isItalian ? "Area utile del tetto" : "Usable roof area"}: ${data.get("area") || ""} m²`,
+      `${isItalian ? "Pagina di origine" : "Source page"}: ${pageSource()}`
+    ].join("\n");
+  }
+
+  const whatsapp = document.createElement("button");
+  whatsapp.type = "button";
+  whatsapp.className = "form-whatsapp";
+  whatsapp.textContent = isItalian ? "Preferisci WhatsApp? Prepara il messaggio ↗" : "Prefer WhatsApp? Prepare your message ↗";
+  const helper = form.querySelector(".form-helper");
+  if (helper) helper.after(whatsapp);
+  else form.append(whatsapp);
+  whatsapp.addEventListener("click", () => {
+    if (!form.reportValidity()) return;
+    window.open(`https://wa.me/393425751557?text=${encodeURIComponent(requestDetails())}`, "_blank", "noopener,noreferrer");
+    const message = form.querySelector("[data-form-message]");
+    if (message) message.textContent = isItalian
+      ? "Messaggio preparato. Controlla e invia su WhatsApp."
+      : "Message prepared. Review and send it in WhatsApp.";
+  });
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
@@ -216,16 +286,12 @@ quoteForms.forEach((form) => {
       return;
     }
 
-    const data = new FormData(form);
-    const body = [
-      `Name / Company: ${data.get("name") || ""}`,
-      `Phone / WhatsApp: ${data.get("countryCode") || ""} ${data.get("phone") || ""}`,
-      `Project location: ${data.get("location") || ""}`,
-      `Roof type: ${data.get("roof") || ""}`,
-      `Usable roof area: ${data.get("area") || ""}`,
-      `Source page: ${pageSource()}`
-    ].join("\n");
-    const subject = "New solar product kit request";
+    const body = requestDetails();
+    const subject = isItalian ? "Richiesta kit fotovoltaico" : "New solar product kit request";
+    const message = form.querySelector("[data-form-message]");
+    if (message) message.textContent = isItalian
+      ? "Richiesta preparata. Controlla la tua app email e invia il messaggio. Se non si apre, usa WhatsApp qui sopra."
+      : "Request prepared. Review and send it in your email app. If it doesn’t open, use WhatsApp above.";
     window.location.href = `mailto:dihanmilano@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
 });

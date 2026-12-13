@@ -1,0 +1,3168 @@
+[
+  {
+    "id": "trina-vertex-s-plus-450",
+    "brand": "Trina Solar",
+    "name": "Vertex S+ 450 W",
+    "model": "TSM-450NEG9R.28",
+    "category": "panels",
+    "image": "trina-vertex-s-plus.webp",
+    "description": {
+      "en": "A compact dual-glass module for residential and small commercial rooftops, combining N-type cells with a black aluminium frame.",
+      "it": "Un modulo compatto a doppio vetro per tetti residenziali e piccoli commerciali, con celle di tipo N e cornice in alluminio nero."
+    },
+    "metrics": [
+      [
+        "450 Wp",
+        "Rated power · STC",
+        "Potenza nominale · STC"
+      ],
+      [
+        "22.5%",
+        "Module efficiency · STC",
+        "Efficienza del modulo · STC"
+      ],
+      [
+        "21 kg",
+        "Module weight",
+        "Peso del modulo"
+      ]
+    ],
+    "features": [
+      [
+        "Dual-glass construction",
+        "Struttura a doppio vetro",
+        "Glass on both sides of the module protects the cell assembly.",
+        "Il vetro su entrambi i lati protegge l’assemblaggio delle celle."
+      ],
+      [
+        "N-type i-TOPCon",
+        "Celle N-type i-TOPCon",
+        "The 450 W model uses Trina’s N-type monocrystalline cell platform.",
+        "Il modello da 450 W utilizza celle monocristalline di tipo N."
+      ],
+      [
+        "Roof-friendly format",
+        "Formato per il tetto",
+        "A 1,762 × 1,134 mm footprint makes the layout easy to review against roof dimensions.",
+        "Il formato da 1.762 × 1.134 mm facilita la verifica del layout sul tetto."
+      ]
+    ],
+    "specs": [
+      [
+        "Model",
+        "Modello",
+        "TSM-450NEG9R.28"
+      ],
+      [
+        "Rated power (STC)",
+        "Potenza nominale (STC)",
+        "450 Wp"
+      ],
+      [
+        "Module efficiency (STC)",
+        "Efficienza del modulo (STC)",
+        "22.5%"
+      ],
+      [
+        "Cell technology",
+        "Tecnologia delle celle",
+        "N-type i-TOPCon"
+      ],
+      [
+        "Construction",
+        "Struttura",
+        "Dual glass / Doppio vetro"
+      ],
+      [
+        "Dimensions (L × W × D)",
+        "Dimensioni (L × P × S)",
+        "1762 × 1134 × 30 mm"
+      ],
+      [
+        "Weight",
+        "Peso",
+        "21.0 kg"
+      ],
+      [
+        "Power tolerance",
+        "Tolleranza di potenza",
+        "0 / +5 W"
+      ]
+    ],
+    "note": {
+      "en": "Power and efficiency are STC ratings for the 450 W variant, not the maximum ratings of the entire series. Layout, shading and string design affect the installed system.",
+      "it": "Potenza ed efficienza sono valori STC del modello da 450 W, non i valori massimi della serie. Layout, ombre e stringhe influenzano il sistema installato."
+    },
+    "application": "stock-solar-residential.webp",
+    "fit": {
+      "en": "A starting point for residential roof layouts",
+      "it": "Un punto di partenza per il tetto di casa"
+    },
+    "fitText": {
+      "en": "Review the usable roof area, module orientation and mounting clearances before choosing quantities. Inverter selection follows the electrical string design.",
+      "it": "Valuta area utile, orientamento dei moduli e distanze di montaggio prima di scegliere le quantità. L’inverter va selezionato in base alle stringhe."
+    },
+    "manufacturer": "https://pages.trinasolar.com/NEG9R.28.html",
+    "datasheet": "https://cdn.estg.eu/p/c/d/6/0/cd60a00cb061e862c618c667209498b0e63831ce_Trina_Vertex_S__Black_Frame__NEG9R.28_Datasheet.pdf",
+    "market": "https://shop.solarlogic.de/en/products/trina-450-tsm-neg9r-28-vertex-s-doppelglas-sl-002941",
+    "imageSource": "https://pages.trinasolar.com/rs/567-KJK-096/images/NEG9R.28_2022PA2.png"
+  },
+  {
+    "id": "jinko-tiger-neo-440",
+    "brand": "JinkoSolar",
+    "name": "Tiger Neo 440 W",
+    "model": "JKM440N-54HL4R-V",
+    "category": "panels",
+    "image": "jinko-tiger-neo-440.webp",
+    "description": {
+      "en": "A 108-cell N-type rooftop module with a black frame and glass-backsheet construction, listed by European PV retailers.",
+      "it": "Un modulo da tetto con 108 semicelle di tipo N, cornice nera e struttura vetro-backsheet, presente nei cataloghi di rivenditori europei."
+    },
+    "metrics": [
+      [
+        "440 Wp",
+        "Rated power · STC",
+        "Potenza nominale · STC"
+      ],
+      [
+        "22.02%",
+        "Module efficiency · STC",
+        "Efficienza del modulo · STC"
+      ],
+      [
+        "108",
+        "Half-cells",
+        "Semicelle"
+      ]
+    ],
+    "features": [
+      [
+        "N-type cell platform",
+        "Celle di tipo N",
+        "A monocrystalline cell design for residential and commercial module layouts.",
+        "Celle monocristalline per layout residenziali e commerciali."
+      ],
+      [
+        "Black aluminium frame",
+        "Cornice in alluminio nero",
+        "A dark frame surrounds the glass-backsheet module.",
+        "La cornice scura circonda il modulo con struttura vetro-backsheet."
+      ],
+      [
+        "Standard roof format",
+        "Formato da tetto",
+        "The 30 mm frame and documented dimensions support an early mounting review.",
+        "Il telaio da 30 mm e le dimensioni documentate aiutano la verifica preliminare del montaggio."
+      ]
+    ],
+    "specs": [
+      [
+        "Model",
+        "Modello",
+        "JKM440N-54HL4R-V"
+      ],
+      [
+        "Rated power (STC)",
+        "Potenza nominale (STC)",
+        "440 Wp"
+      ],
+      [
+        "Module efficiency (STC)",
+        "Efficienza del modulo (STC)",
+        "22.02%"
+      ],
+      [
+        "Cells",
+        "Celle",
+        "108 · N-type monocrystalline"
+      ],
+      [
+        "Construction",
+        "Struttura",
+        "Glass / backsheet"
+      ],
+      [
+        "Frame",
+        "Cornice",
+        "Black aluminium / Alluminio nero"
+      ],
+      [
+        "Dimensions (L × W × D)",
+        "Dimensioni (L × P × S)",
+        "1762 × 1134 × 30 mm"
+      ],
+      [
+        "Weight (EU listing)",
+        "Peso (scheda rivenditore UE)",
+        "22 kg"
+      ]
+    ],
+    "note": {
+      "en": "This reference is the 54HL4R-V model. Do not substitute specifications from similarly named full-black or bifacial versions. Availability varies; the linked image retailer currently marks this item unavailable.",
+      "it": "Il riferimento è il modello 54HL4R-V. Le versioni full-black o bifacciali hanno specifiche diverse. La disponibilità varia: il rivenditore della foto indica attualmente il prodotto non disponibile."
+    },
+    "application": "stock-solar-home.webp",
+    "fit": {
+      "en": "Compare module counts before choosing a kit",
+      "it": "Confronta il numero di moduli prima del kit"
+    },
+    "fitText": {
+      "en": "Use the module footprint alongside roof measurements to compare layouts. Keep roof access and mounting requirements in the discussion with your installer.",
+      "it": "Confronta l’ingombro dei moduli con le misure del tetto. Valuta accessi e requisiti di montaggio con il tuo installatore."
+    },
+    "manufacturer": "https://jinkosolar.eu/wp-content/uploads/JKM425-445N-54HL4R-V-F1.3C1-EN-BF-EU.pdf",
+    "datasheet": "https://www.mg-solar-shop.de/_datasheets/113711-datasheet-jkm425-450n-54hl4r-v.pdf",
+    "market": "https://www.solarics.de/products/jinko-solarmodul-jkm440n-54hl4r-v-schwarzer-rahmen",
+    "secondary": "https://www.mg-solar-shop.de/jinko-tiger-neo-440-wp-n-type-solarmodul-54hl4r-v",
+    "imageSource": "https://www.mg-solar-shop.de/media/b8/07/ff/1763385199/bea8957c906341dfac7c683655980574.jpg?ts=1763385199"
+  },
+  {
+    "id": "goodwe-et-g2-10kw",
+    "brand": "GoodWe",
+    "name": "ET G2 · 10 kW",
+    "model": "GW10K-ET-20",
+    "category": "inverters",
+    "image": "goodwe-et-g2.webp",
+    "description": {
+      "en": "A three-phase hybrid inverter with three independent MPPTs, designed to connect rooftop generation with compatible high-voltage storage.",
+      "it": "Un inverter ibrido trifase con tre MPPT indipendenti, per collegare la produzione fotovoltaica a un accumulo ad alta tensione compatibile."
+    },
+    "metrics": [
+      [
+        "10 kW",
+        "Nominal AC output",
+        "Potenza AC nominale"
+      ],
+      [
+        "3 MPPT",
+        "Independent trackers",
+        "Inseguitori indipendenti"
+      ],
+      [
+        "98.2%",
+        "Maximum efficiency",
+        "Efficienza massima"
+      ]
+    ],
+    "features": [
+      [
+        "Three roof inputs",
+        "Tre ingressi MPPT",
+        "Three independent trackers allow separate string design for different roof sections.",
+        "Tre inseguitori indipendenti consentono di gestire sezioni di tetto diverse."
+      ],
+      [
+        "High-voltage storage",
+        "Accumulo ad alta tensione",
+        "The battery input operates across a 150–720 V range.",
+        "L’ingresso batteria opera nell’intervallo 150–720 V."
+      ],
+      [
+        "Connected system",
+        "Sistema connesso",
+        "The EMEA datasheet lists Wi-Fi, LAN and Bluetooth portal communication.",
+        "La scheda EMEA indica comunicazione tramite Wi-Fi, LAN e Bluetooth."
+      ]
+    ],
+    "specs": [
+      [
+        "Model",
+        "Modello",
+        "GW10K-ET-20"
+      ],
+      [
+        "Type",
+        "Tipo",
+        "Three-phase hybrid / Ibrido trifase"
+      ],
+      [
+        "Nominal AC output",
+        "Potenza AC nominale",
+        "10,000 W"
+      ],
+      [
+        "Independent MPPTs",
+        "MPPT indipendenti",
+        "3"
+      ],
+      [
+        "Maximum efficiency",
+        "Efficienza massima",
+        "98.2%"
+      ],
+      [
+        "Battery voltage",
+        "Tensione batteria",
+        "150–720 V"
+      ],
+      [
+        "Protection rating",
+        "Grado di protezione",
+        "IP66"
+      ],
+      [
+        "Dimensions (W × H × D)",
+        "Dimensioni (L × A × P)",
+        "496 × 460 × 221 mm"
+      ]
+    ],
+    "note": {
+      "en": "Specifications follow the EMEA datasheet for GW10K-ET-20. Battery compatibility, backup loads and optional functions require model-specific checks; this page does not describe a pre-approved kit.",
+      "it": "Specifiche dalla scheda EMEA per GW10K-ET-20. Compatibilità batteria, carichi di backup e funzioni opzionali richiedono verifiche specifiche; questa pagina non descrive un kit già approvato."
+    },
+    "application": "stock-solar-flat-roof.webp",
+    "fit": {
+      "en": "Bring generation and storage into one plan",
+      "it": "Produzione e accumulo nello stesso progetto"
+    },
+    "fitText": {
+      "en": "Consider this inverter class when planning a three-phase project with storage. Define roof strings, battery selection and any backup circuits as a complete system.",
+      "it": "Questa classe di inverter è un riferimento per progetti trifase con accumulo. Definisci stringhe, batteria ed eventuali circuiti di backup come sistema completo."
+    },
+    "manufacturer": "https://en.goodwe.com/et-g2",
+    "datasheet": "https://emea.goodwe.com/Ftp/Downloads/Datasheet/EMEA/GW_ET-G2_Datasheet_EMEA-GR-EN.pdf",
+    "market": "https://en.pvkomplett.com/Products/goodwe-et-g2-8-12-kw-hybrid-inverter",
+    "imageSource": "https://en.goodwe.com/Public/Uploads/uploadfile/images/20250529/ETG2-1.png"
+  },
+  {
+    "id": "sungrow-sh10rt",
+    "brand": "Sungrow",
+    "name": "SH10RT · 10 kW",
+    "model": "SH10RT",
+    "category": "inverters",
+    "image": "sungrow-sh10rt.webp",
+    "description": {
+      "en": "A three-phase hybrid inverter with two MPPTs and high-voltage battery support, listed for residential PV and storage projects in Europe.",
+      "it": "Un inverter ibrido trifase con due MPPT e supporto per batterie ad alta tensione, presente nei cataloghi europei per fotovoltaico e accumulo residenziale."
+    },
+    "metrics": [
+      [
+        "10 kW",
+        "Nominal AC output",
+        "Potenza AC nominale"
+      ],
+      [
+        "2 MPPT",
+        "Independent trackers",
+        "Inseguitori indipendenti"
+      ],
+      [
+        "98.4%",
+        "Maximum efficiency",
+        "Efficienza massima"
+      ]
+    ],
+    "features": [
+      [
+        "Two MPPT inputs",
+        "Due ingressi MPPT",
+        "Separate trackers support the electrical design of different module strings.",
+        "Due inseguitori supportano il progetto elettrico di stringhe diverse."
+      ],
+      [
+        "Battery-ready architecture",
+        "Architettura per accumulo",
+        "A 150–600 V battery interface connects compatible high-voltage batteries.",
+        "L’interfaccia da 150–600 V collega batterie ad alta tensione compatibili."
+      ],
+      [
+        "Wall-mounted format",
+        "Installazione a parete",
+        "The documented IP65 enclosure measures 460 × 540 × 170 mm.",
+        "L’involucro IP65 documentato misura 460 × 540 × 170 mm."
+      ]
+    ],
+    "specs": [
+      [
+        "Model",
+        "Modello",
+        "SH10RT"
+      ],
+      [
+        "Type",
+        "Tipo",
+        "Three-phase hybrid / Ibrido trifase"
+      ],
+      [
+        "Nominal AC output",
+        "Potenza AC nominale",
+        "10,000 W"
+      ],
+      [
+        "Independent MPPTs",
+        "MPPT indipendenti",
+        "2"
+      ],
+      [
+        "Maximum efficiency",
+        "Efficienza massima",
+        "98.4%"
+      ],
+      [
+        "Battery voltage",
+        "Tensione batteria",
+        "150–600 V"
+      ],
+      [
+        "Protection rating",
+        "Grado di protezione",
+        "IP65"
+      ],
+      [
+        "Dimensions (W × H × D)",
+        "Dimensioni (L × A × P)",
+        "460 × 540 × 170 mm"
+      ]
+    ],
+    "note": {
+      "en": "Values follow Sungrow’s German SH5.0–10RT datasheet, version 22.1. SH10RT, SH10RT-20 and other hardware revisions must not be treated as interchangeable. Confirm the offered revision before sourcing.",
+      "it": "Valori dalla scheda tedesca Sungrow SH5.0–10RT, versione 22.1. SH10RT, SH10RT-20 e altre revisioni non sono intercambiabili. Conferma la revisione proposta prima della fornitura."
+    },
+    "application": "stock-solar-commercial.webp",
+    "fit": {
+      "en": "A reference for three-phase solar planning",
+      "it": "Un riferimento per progetti fotovoltaici trifase"
+    },
+    "fitText": {
+      "en": "Start with the roof layout and site consumption, then check string voltages and supported batteries. Backup behavior depends on the complete system configuration.",
+      "it": "Parti dal layout del tetto e dai consumi, poi verifica tensioni di stringa e batterie supportate. Il backup dipende dalla configurazione completa."
+    },
+    "manufacturer": "https://ger.sungrowpower.com/upload/file/20240916/DE_DS_SH5.0RT_6.0RT_8.0RT_10RT_Datenblatt.pdf",
+    "datasheet": "https://ger.sungrowpower.com/upload/file/20240916/DE_DS_SH5.0RT_6.0RT_8.0RT_10RT_Datenblatt.pdf",
+    "market": "https://www.masterenergy.eu/en_GB/p/Sungrow-10kW-SH10RT-hybrid-inverter/2310",
+    "imageSource": "https://www.maxsel.de/wp-content/uploads/2021/05/7-252Ff-252F6-252F8-252F7f681e4addb0b73414b07e157b3c293d2df9d870_det_ivh_sung_shx-xrt.webp"
+  },
+  {
+    "id": "byd-hvs-7-7",
+    "brand": "BYD",
+    "name": "Battery-Box Premium HVS 7.7",
+    "model": "HVS 7.7",
+    "category": "batteries",
+    "image": "byd-hvs-7-7.webp",
+    "description": {
+      "en": "A modular high-voltage LFP battery tower with three HVS modules, providing 7.68 kWh of usable DC energy under the manufacturer’s test conditions.",
+      "it": "Un accumulo modulare LFP ad alta tensione con tre moduli HVS e 7,68 kWh di energia DC utilizzabile nelle condizioni di prova del produttore."
+    },
+    "metrics": [
+      [
+        "7.68 kWh",
+        "Usable DC energy",
+        "Energia DC utilizzabile"
+      ],
+      [
+        "3",
+        "HVS modules",
+        "Moduli HVS"
+      ],
+      [
+        "LFP",
+        "Cell chemistry",
+        "Chimica delle celle"
+      ]
+    ],
+    "features": [
+      [
+        "Modular tower",
+        "Torre modulare",
+        "Three 2.56 kWh HVS modules form the 7.7 configuration.",
+        "Tre moduli HVS da 2,56 kWh compongono la configurazione 7.7."
+      ],
+      [
+        "Lithium iron phosphate",
+        "Litio ferro fosfato",
+        "The battery uses LiFePO4 cell chemistry.",
+        "L’accumulo utilizza celle con chimica LiFePO4."
+      ],
+      [
+        "Inverter-led integration",
+        "Integrazione con l’inverter",
+        "Selection follows BYD’s compatibility list and the required module count.",
+        "La selezione segue la lista BYD degli inverter compatibili e il numero di moduli richiesto."
+      ]
+    ],
+    "specs": [
+      [
+        "Configuration",
+        "Configurazione",
+        "HVS 7.7"
+      ],
+      [
+        "Usable DC energy",
+        "Energia DC utilizzabile",
+        "7.68 kWh"
+      ],
+      [
+        "Battery modules",
+        "Moduli batteria",
+        "3 × 2.56 kWh"
+      ],
+      [
+        "Cell chemistry",
+        "Chimica delle celle",
+        "LiFePO4 / LFP"
+      ],
+      [
+        "Nominal voltage",
+        "Tensione nominale",
+        "307.2 V"
+      ],
+      [
+        "Protection rating",
+        "Grado di protezione",
+        "IP55"
+      ],
+      [
+        "Dimensions (H × W × D)",
+        "Dimensioni (A × L × P)",
+        "995 × 585 × 298 mm"
+      ],
+      [
+        "Mounting",
+        "Montaggio",
+        "Floor-standing / A pavimento"
+      ]
+    ],
+    "note": {
+      "en": "Specifications reference the HVS BCU2.0 datasheet. Usable energy is measured at 25°C, 100% DoD and 0.2C; system-delivered energy varies with the inverter. Confirm control-unit generation and approved compatibility.",
+      "it": "Specifiche dalla scheda HVS BCU2.0. Energia utile misurata a 25°C, DoD 100% e 0,2C; l’energia del sistema varia con l’inverter. Conferma generazione dell’unità di controllo e compatibilità approvata."
+    },
+    "application": "stock-solar-home.webp",
+    "fit": {
+      "en": "Store daytime energy for later use",
+      "it": "Conserva l’energia del giorno per usarla dopo"
+    },
+    "fitText": {
+      "en": "Discuss daily consumption, battery location and the existing or planned inverter before selecting storage capacity. A battery tower alone does not provide an independent backup system.",
+      "it": "Valuta consumi giornalieri, posizione e inverter esistente o previsto prima di scegliere la capacità. La sola batteria non costituisce un sistema di backup indipendente."
+    },
+    "manufacturer": "https://www.bydbatterybox.com/",
+    "datasheet": "https://www.bydbatterybox.com/uploads/downloads/BCU2.0_BBOX_HVS_Datasheet_EN_V1.0_250328-67ee42d4ced21.pdf",
+    "market": "https://www.europe-solarstore.com/byd-battery-box-premium-hvs-7-7.html",
+    "imageSource": "https://www.europe-solarstore.com/media/catalog/product/cache/1/image/363x/040ec09b1e35df139433887a97daa66f/b/y/byd-battery-box-premium-hvs_7.7.png"
+  },
+  {
+    "id": "huawei-luna2000-7-s1",
+    "brand": "Huawei",
+    "name": "LUNA2000-7-S1",
+    "model": "LUNA2000-7-S1",
+    "category": "batteries",
+    "image": "huawei-luna-s1.webp",
+    "description": {
+      "en": "A modular residential storage system with one 6.9 kWh LFP battery module and a dedicated power control unit for a compatible Huawei solar system.",
+      "it": "Un sistema di accumulo residenziale con un modulo LFP da 6,9 kWh e un’unità di controllo dedicata, per un impianto Huawei compatibile."
+    },
+    "metrics": [
+      [
+        "6.9 kWh",
+        "Usable energy",
+        "Energia utilizzabile"
+      ],
+      [
+        "3.5 kW",
+        "Max. charge / discharge",
+        "Carica / scarica massima"
+      ],
+      [
+        "IP66",
+        "Protection rating",
+        "Grado di protezione"
+      ]
+    ],
+    "features": [
+      [
+        "One-module configuration",
+        "Configurazione con un modulo",
+        "The 7-S1 reference combines one 7-E1 energy module with a 10KW-C1 control unit.",
+        "Il riferimento 7-S1 abbina un modulo 7-E1 a un’unità di controllo 10KW-C1."
+      ],
+      [
+        "LFP storage",
+        "Accumulo LFP",
+        "Lithium iron phosphate cells provide the energy storage stage.",
+        "Le celle al litio ferro fosfato costituiscono l’accumulo energetico."
+      ],
+      [
+        "Huawei ecosystem",
+        "Ecosistema Huawei",
+        "Use the manufacturer’s supported inverter list to define the complete system.",
+        "Definisci il sistema completo usando la lista degli inverter supportati dal produttore."
+      ]
+    ],
+    "specs": [
+      [
+        "System model",
+        "Modello di sistema",
+        "LUNA2000-7-S1"
+      ],
+      [
+        "Usable energy",
+        "Energia utilizzabile",
+        "6.9 kWh"
+      ],
+      [
+        "Max. charging / discharging",
+        "Carica / scarica massima",
+        "3.5 kW"
+      ],
+      [
+        "Power control module",
+        "Modulo di controllo",
+        "LUNA2000-10KW-C1"
+      ],
+      [
+        "Battery module",
+        "Modulo batteria",
+        "1 × LUNA2000-7-E1"
+      ],
+      [
+        "Cell chemistry",
+        "Chimica delle celle",
+        "LiFePO4 / LFP"
+      ],
+      [
+        "Protection rating",
+        "Grado di protezione",
+        "IP66"
+      ],
+      [
+        "Dimensions (W × D × H)",
+        "Dimensioni (L × P × A)",
+        "590 × 255 × 510 mm"
+      ]
+    ],
+    "note": {
+      "en": "The model name rounds to 7 kWh; the specified usable energy is 6.9 kWh. Figures are measured at beginning of life, 25°C, 100% DoD and 0.2C. Inverter and firmware compatibility must be confirmed.",
+      "it": "Il nome arrotonda a 7 kWh, ma l’energia utilizzabile specificata è 6,9 kWh. Valori a inizio vita, 25°C, DoD 100% e 0,2C. Compatibilità di inverter e firmware da confermare."
+    },
+    "application": "stock-solar-residential.webp",
+    "fit": {
+      "en": "Plan storage as part of the home energy system",
+      "it": "Progetta l’accumulo come parte del sistema casa"
+    },
+    "fitText": {
+      "en": "Pair the capacity discussion with your household consumption profile and the supported inverter family. Discuss installation space and any backup requirements with your installer.",
+      "it": "Valuta la capacità insieme al profilo dei consumi e alla famiglia di inverter supportata. Verifica spazio di installazione ed eventuale backup con l’installatore."
+    },
+    "manufacturer": "https://solar.huawei.com/en/products/luna2000-7-14-21-s1/specs/",
+    "datasheet": "https://solar.huawei.com/admin/asset/v1/pro/view/8da96b44831242eea1ddc3f4bf94a518.pdf",
+    "market": "https://shop.corswarem.eu/en_GB/shop/solar-panels-electrical-home-batteries-20/huawei-luna2000-s1-7-kwh-81504",
+    "imageSource": "https://solar.huawei.com/-/media/hcomponent-solar-spaces-product-image/0.1.0.20241212215003/component/img/sec-2-img1.png"
+  },
+  {
+    "id": "k2-singlerail-36",
+    "brand": "K2 Systems",
+    "name": "SingleRail 36 · 4.80 m",
+    "model": "2004393",
+    "category": "mounting",
+    "image": "k2-singlerail-36.webp",
+    "description": {
+      "en": "An aluminium mounting rail with side connection for K2 mounting designs. The 4.80 m reference must be checked against the roof’s structural design.",
+      "it": "Una guida di montaggio in alluminio con collegamento laterale per progetti K2. Il riferimento da 4,80 m va verificato con il calcolo strutturale del tetto."
+    },
+    "metrics": [
+      [
+        "4.80 m",
+        "Rail length",
+        "Lunghezza guida"
+      ],
+      [
+        "36 mm",
+        "Rail height",
+        "Altezza guida"
+      ],
+      [
+        "39.4 mm",
+        "Rail width",
+        "Larghezza guida"
+      ]
+    ],
+    "specs": [
+      [
+        "Reference",
+        "Codice",
+        "2004393"
+      ],
+      [
+        "Length",
+        "Lunghezza",
+        "4.80 m"
+      ],
+      [
+        "Height",
+        "Altezza",
+        "36 mm"
+      ],
+      [
+        "Width",
+        "Larghezza",
+        "39.4 mm"
+      ],
+      [
+        "Material",
+        "Materiale",
+        "Aluminium EN AW-6063 T66"
+      ],
+      [
+        "Component",
+        "Componente",
+        "Mounting rail / Guida di montaggio"
+      ]
+    ],
+    "features": [
+      [
+        "A defined reference",
+        "Un riferimento preciso",
+        "Use the exact model and sales unit when requesting a quotation.",
+        "Indica modello esatto e unità di vendita nella richiesta."
+      ],
+      [
+        "Part of a complete system",
+        "Parte di un sistema completo",
+        "The component needs a project-specific compatibility review.",
+        "Il componente richiede una verifica di compatibilità con il progetto."
+      ],
+      [
+        "Original documentation",
+        "Documentazione originale",
+        "Check the linked manufacturer documentation before installation.",
+        "Consulta la documentazione del produttore prima dell’installazione."
+      ]
+    ],
+    "note": {
+      "en": "Confirm the exact revision and installation requirements. This component is not a complete installation kit.",
+      "it": "Conferma revisione esatta e requisiti di installazione. Il componente non è un kit di installazione completo."
+    },
+    "application": "stock-mounting.webp",
+    "fit": {
+      "en": "Small components. A complete project.",
+      "it": "Piccoli componenti. Un progetto completo."
+    },
+    "fitText": {
+      "en": "Plan quantities, routing and installation with your installer. Add this reference to your order request so the configuration can be checked together.",
+      "it": "Pianifica quantità, percorsi e installazione con il tuo installatore. Aggiungi questo riferimento alla richiesta per verificare insieme la configurazione."
+    },
+    "manufacturer": "https://catalogue.k2-systems.com/de/singlerail-36/2004393",
+    "datasheet": "https://catalogue.k2-systems.com/de/singlerail-36/2004393",
+    "market": "https://catalogue.k2-systems.com/de/singlerail-36/2004393",
+    "unit": "piece",
+    "imageIllustrative": false,
+    "imageSource": "https://catalogue.k2-systems.com/media/0e/ca/e0/2004257-MD01.jpg?ts=1691493208"
+  },
+  {
+    "id": "lapp-solar-6mm-100m",
+    "brand": "LAPP",
+    "name": "Solar cable · 6 mm² · 100 m",
+    "model": "1023760 · H1Z2Z2-K · black",
+    "category": "cables",
+    "image": "lapp-solar-6mm.webp",
+    "description": {
+      "en": "A black single-core 6 mm² PV cable reference, presented here as one 100 m roll. Cable routing, voltage drop and connector selection require an installation design.",
+      "it": "Cavo fotovoltaico nero unipolare da 6 mm², proposto qui come una bobina da 100 m. Percorso, caduta di tensione e connettori richiedono un progetto."
+    },
+    "metrics": [
+      [
+        "6 mm²",
+        "Cross-section",
+        "Sezione"
+      ],
+      [
+        "100 m",
+        "One sales unit",
+        "Una unità di vendita"
+      ],
+      [
+        "1 core",
+        "Cable construction",
+        "Conduttore"
+      ]
+    ],
+    "specs": [
+      [
+        "Reference",
+        "Codice",
+        "1023760"
+      ],
+      [
+        "Type",
+        "Tipo",
+        "H1Z2Z2-K"
+      ],
+      [
+        "Cross-section",
+        "Sezione",
+        "6 mm²"
+      ],
+      [
+        "Colour",
+        "Colore",
+        "Black / Nero"
+      ],
+      [
+        "Sales unit",
+        "Unità di vendita",
+        "100 m roll / Bobina 100 m"
+      ],
+      [
+        "Application",
+        "Applicazione",
+        "PV cable / Cavo fotovoltaico"
+      ]
+    ],
+    "features": [
+      [
+        "A defined reference",
+        "Un riferimento preciso",
+        "Use the exact model and sales unit when requesting a quotation.",
+        "Indica modello esatto e unità di vendita nella richiesta."
+      ],
+      [
+        "Part of a complete system",
+        "Parte di un sistema completo",
+        "The component needs a project-specific compatibility review.",
+        "Il componente richiede una verifica di compatibilità con il progetto."
+      ],
+      [
+        "Original documentation",
+        "Documentazione originale",
+        "Check the linked manufacturer documentation before installation.",
+        "Consulta la documentazione del produttore prima dell’installazione."
+      ]
+    ],
+    "note": {
+      "en": "Confirm the exact revision and installation requirements. This component is not a complete installation kit.",
+      "it": "Conferma revisione esatta e requisiti di installazione. Il componente non è un kit di installazione completo."
+    },
+    "application": "stock-electrical.webp",
+    "fit": {
+      "en": "Small components. A complete project.",
+      "it": "Piccoli componenti. Un progetto completo."
+    },
+    "fitText": {
+      "en": "Plan quantities, routing and installation with your installer. Add this reference to your order request so the configuration can be checked together.",
+      "it": "Pianifica quantità, percorsi e installazione con il tuo installatore. Aggiungi questo riferimento alla richiesta per verificare insieme la configurazione."
+    },
+    "manufacturer": "https://www.lapp.ch/file/366/Erneuerbare%20Energie/h1z2z2-k.pdf",
+    "datasheet": "https://www.lapp.ch/file/366/Erneuerbare%20Energie/h1z2z2-k.pdf",
+    "market": "https://eeparts.de/lapp-h1z2z2-k-1x6mm-schwarz-1023760-100.html",
+    "unit": "roll100m",
+    "imageIllustrative": true,
+    "imageSource": "Local illustrative application photograph; see assets/PHOTO-SOURCES.md"
+  },
+  {
+    "id": "phoenix-val-ms-1000dc",
+    "brand": "Phoenix Contact",
+    "name": "VAL-MS 1000DC-PV/2+V",
+    "model": "2800628",
+    "category": "cables",
+    "image": "phoenix-val-ms.webp",
+    "description": {
+      "en": "A Type 2 photovoltaic surge protection reference for 1,000 V DC systems. Device selection depends on the array, earthing and the complete protection design.",
+      "it": "Un riferimento di protezione da sovratensioni di tipo 2 per sistemi fotovoltaici da 1.000 V DC. La scelta dipende da campo FV, messa a terra e progetto delle protezioni."
+    },
+    "metrics": [
+      [
+        "Type 2",
+        "Surge protection",
+        "Protezione SPD"
+      ],
+      [
+        "1000 V",
+        "DC system reference",
+        "Riferimento sistema DC"
+      ],
+      [
+        "DIN rail",
+        "Mounting",
+        "Montaggio"
+      ]
+    ],
+    "specs": [
+      [
+        "Reference",
+        "Codice",
+        "2800628"
+      ],
+      [
+        "Model",
+        "Modello",
+        "VAL-MS 1000DC-PV/2+V"
+      ],
+      [
+        "Type",
+        "Tipo",
+        "Type 2 SPD"
+      ],
+      [
+        "System reference",
+        "Riferimento sistema",
+        "1000 V DC"
+      ],
+      [
+        "Mounting",
+        "Montaggio",
+        "DIN rail"
+      ],
+      [
+        "Application",
+        "Applicazione",
+        "Photovoltaic surge protection"
+      ]
+    ],
+    "features": [
+      [
+        "A defined reference",
+        "Un riferimento preciso",
+        "Use the exact model and sales unit when requesting a quotation.",
+        "Indica modello esatto e unità di vendita nella richiesta."
+      ],
+      [
+        "Part of a complete system",
+        "Parte di un sistema completo",
+        "The component needs a project-specific compatibility review.",
+        "Il componente richiede una verifica di compatibilità con il progetto."
+      ],
+      [
+        "Original documentation",
+        "Documentazione originale",
+        "Check the linked manufacturer documentation before installation.",
+        "Consulta la documentazione del produttore prima dell’installazione."
+      ]
+    ],
+    "note": {
+      "en": "Confirm the exact revision and installation requirements. This component is not a complete installation kit.",
+      "it": "Conferma revisione esatta e requisiti di installazione. Il componente non è un kit di installazione completo."
+    },
+    "application": "stock-electrical.webp",
+    "fit": {
+      "en": "Small components. A complete project.",
+      "it": "Piccoli componenti. Un progetto completo."
+    },
+    "fitText": {
+      "en": "Plan quantities, routing and installation with your installer. Add this reference to your order request so the configuration can be checked together.",
+      "it": "Pianifica quantità, percorsi e installazione con il tuo installatore. Aggiungi questo riferimento alla richiesta per verificare insieme la configurazione."
+    },
+    "manufacturer": "https://www.phoenixcontact.com/en-gb/products/pv-arrester-val-ms-1000dc-pv2v-2800628",
+    "datasheet": "https://docs.rs-online.com/da92/A700000008862543.pdf",
+    "market": "https://shop.shortec.com/phoenix-contact/surge-protection/surge-protection-for-photovoltaic-systems/surge-protective-devices-for-photovoltaic-systems/",
+    "unit": "piece",
+    "imageIllustrative": true,
+    "imageSource": "Local illustrative application photograph; see assets/PHOTO-SOURCES.md"
+  },
+  {
+    "id": "huawei-smart-dongle-wlan-fe",
+    "brand": "Huawei",
+    "name": "Smart Dongle WLAN-FE",
+    "model": "SDongleA-05",
+    "category": "monitoring",
+    "image": "huawei-smart-dongle.webp",
+    "description": {
+      "en": "A WLAN and Fast Ethernet communication accessory for compatible Huawei inverters. It connects a supported system to monitoring; it is not a universal energy meter.",
+      "it": "Un accessorio di comunicazione WLAN e Fast Ethernet per inverter Huawei compatibili. Collega il sistema al monitoraggio; non è un contatore universale."
+    },
+    "metrics": [
+      [
+        "WLAN / FE",
+        "Connectivity",
+        "Connessione"
+      ],
+      [
+        "IP65",
+        "Protection rating",
+        "Grado di protezione"
+      ],
+      [
+        "USB",
+        "Connection interface",
+        "Interfaccia"
+      ]
+    ],
+    "specs": [
+      [
+        "Model",
+        "Modello",
+        "SDongleA-05"
+      ],
+      [
+        "Communication",
+        "Comunicazione",
+        "WLAN / Fast Ethernet"
+      ],
+      [
+        "Interface",
+        "Interfaccia",
+        "USB"
+      ],
+      [
+        "Protection",
+        "Protezione",
+        "IP65"
+      ],
+      [
+        "Dimensions",
+        "Dimensioni",
+        "146 × 48 × 33 mm"
+      ],
+      [
+        "Compatibility",
+        "Compatibilità",
+        "Selected Huawei inverters / Inverter Huawei selezionati"
+      ]
+    ],
+    "features": [
+      [
+        "A defined reference",
+        "Un riferimento preciso",
+        "Use the exact model and sales unit when requesting a quotation.",
+        "Indica modello esatto e unità di vendita nella richiesta."
+      ],
+      [
+        "Part of a complete system",
+        "Parte di un sistema completo",
+        "The component needs a project-specific compatibility review.",
+        "Il componente richiede una verifica di compatibilità con il progetto."
+      ],
+      [
+        "Original documentation",
+        "Documentazione originale",
+        "Check the linked manufacturer documentation before installation.",
+        "Consulta la documentazione del produttore prima dell’installazione."
+      ]
+    ],
+    "note": {
+      "en": "Confirm the exact revision and installation requirements. This component is not a complete installation kit.",
+      "it": "Conferma revisione esatta e requisiti di installazione. Il componente non è un kit di installazione completo."
+    },
+    "application": "stock-inspection.webp",
+    "fit": {
+      "en": "Small components. A complete project.",
+      "it": "Piccoli componenti. Un progetto completo."
+    },
+    "fitText": {
+      "en": "Plan quantities, routing and installation with your installer. Add this reference to your order request so the configuration can be checked together.",
+      "it": "Pianifica quantità, percorsi e installazione con il tuo installatore. Aggiungi questo riferimento alla richiesta per verificare insieme la configurazione."
+    },
+    "manufacturer": "https://solar.huawei.com/admin/asset/v1/pro/view/37973b9d0ac64f8bbac4d5dce45cda84.pdf",
+    "datasheet": "https://solar.huawei.com/admin/asset/v1/pro/view/37973b9d0ac64f8bbac4d5dce45cda84.pdf",
+    "market": "https://en.pvkomplett.com/Products/Huawei-smart-dongle-WLAN",
+    "unit": "piece",
+    "imageIllustrative": false,
+    "imageSource": "https://res.cloudinary.com/sonix-solar-gmbh/image/upload/lueq2lvggybghqjzuhnr"
+  },
+  {
+    "id": "ja-solar-450",
+    "brand": "JA Solar",
+    "name": "DeepBlue 4.0 Pro · 450 W",
+    "model": "JAM54D41-450/LB",
+    "category": "panels",
+    "image": "ja-solar-450.webp",
+    "description": {
+      "en": "A bifacial N-type module with a dual-glass construction, adding another rooftop option in the 450 W class.",
+      "it": "Un modulo bifacciale di tipo N con struttura a doppio vetro, un’altra opzione da tetto nella classe 450 W."
+    },
+    "metrics": [
+      [
+        "450 Wp",
+        "Rated power · STC",
+        "Potenza nominale · STC"
+      ],
+      [
+        "22.5%",
+        "Module efficiency · STC",
+        "Efficienza del modulo · STC"
+      ],
+      [
+        "108",
+        "Half-cells",
+        "Semicelle"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "JAM54D41-450/LB"
+      ],
+      [
+        "Rated power (STC)",
+        "Potenza nominale (STC)",
+        "450 Wp"
+      ],
+      [
+        "Efficiency (STC)",
+        "Efficienza (STC)",
+        "22.5%"
+      ],
+      [
+        "Cell platform",
+        "Tecnologia celle",
+        "N-type TOPCon"
+      ],
+      [
+        "Construction",
+        "Struttura",
+        "Dual glass / Doppio vetro"
+      ],
+      [
+        "Cell count",
+        "Numero celle",
+        "108"
+      ]
+    ],
+    "features": [
+      [
+        "N-type platform",
+        "Tecnologia di tipo N",
+        "TOPCon cells are used in this module family.",
+        "Questa famiglia di moduli utilizza celle TOPCon."
+      ],
+      [
+        "Bifacial construction",
+        "Struttura bifacciale",
+        "Rear-side light can contribute under suitable mounting and surface conditions.",
+        "La luce sul retro può contribuire in condizioni adatte di montaggio e superficie."
+      ],
+      [
+        "450 W reference",
+        "Riferimento da 450 W",
+        "The quoted output belongs to the selected variant at STC.",
+        "La potenza indicata si riferisce alla variante selezionata in condizioni STC."
+      ]
+    ],
+    "manufacturer": "https://intersolar.jasolar.com/2/images/JAM54D41_LB_455W_EN.pdf",
+    "datasheet": "https://solar24.shop/media/51/ce/74/1795848759/datenblatt-technisches-datenblatt-ja-solar-jam54d41-455lb-s24-jam54d41455lb-05c7a0f5.pdf?ts=1795848760",
+    "market": "https://solar24.shop/ja-solar-jam54d41-450-lb-solarmodul-450-wp",
+    "imageSource": "https://solar24.shop/teilen/b/cef76300a7494b25ba8a0fba0aab2e94-d38dd50fd6a0.jpg",
+    "note": {
+      "en": "Use the 450/LB column of the series datasheet. Rear-side gain is site-dependent; confirm glass thickness, finish and exact revision with the supplier.",
+      "it": "Usa la colonna 450/LB della scheda di serie. Il contributo del retro dipende dal sito; conferma spessore dei vetri, finitura e revisione con il fornitore."
+    },
+    "application": "stock-solar-residential.webp",
+    "fit": {
+      "en": "Find the right module layout.",
+      "it": "Trova il layout giusto per i moduli."
+    },
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    }
+  },
+  {
+    "id": "longi-435",
+    "brand": "LONGi",
+    "name": "Hi-MO 6 Explorer · 435 W",
+    "model": "LR5-54HTH-435M",
+    "category": "panels",
+    "image": "longi-435.webp",
+    "description": {
+      "en": "A 435 W HPBC module in a compact residential format, with a black frame and a single-glass construction.",
+      "it": "Un modulo HPBC da 435 W in formato residenziale compatto, con cornice nera e struttura a vetro singolo."
+    },
+    "metrics": [
+      [
+        "435 Wp",
+        "Rated power · STC",
+        "Potenza nominale · STC"
+      ],
+      [
+        "22.3%",
+        "Module efficiency · STC",
+        "Efficienza del modulo · STC"
+      ],
+      [
+        "20.8 kg",
+        "Module weight",
+        "Peso modulo"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "LR5-54HTH-435M"
+      ],
+      [
+        "Rated power (STC)",
+        "Potenza nominale (STC)",
+        "435 Wp"
+      ],
+      [
+        "Efficiency (STC)",
+        "Efficienza (STC)",
+        "22.3%"
+      ],
+      [
+        "Cells",
+        "Celle",
+        "108 · HPBC"
+      ],
+      [
+        "Dimensions",
+        "Dimensioni",
+        "1722 × 1134 × 30 mm"
+      ],
+      [
+        "Weight",
+        "Peso",
+        "20.8 kg"
+      ],
+      [
+        "Glass thickness",
+        "Spessore vetro",
+        "3.2 mm"
+      ]
+    ],
+    "features": [
+      [
+        "HPBC cell design",
+        "Celle HPBC",
+        "A back-contact cell architecture is used in the Explorer series.",
+        "La serie Explorer utilizza un’architettura delle celle a contatti posteriori."
+      ],
+      [
+        "Compact footprint",
+        "Ingombro compatto",
+        "A 1,722 mm length helps compare module counts across roof layouts.",
+        "La lunghezza di 1.722 mm aiuta a confrontare il numero di moduli sul tetto."
+      ],
+      [
+        "Documented format",
+        "Formato documentato",
+        "The reference sheet lists a 30 mm aluminium frame.",
+        "La scheda di riferimento indica una cornice in alluminio da 30 mm."
+      ]
+    ],
+    "manufacturer": "https://static.longi.com/20_L_Gi_LE_PM_T_PMD_059_F130_LR_5_54_HTH_415_435_M_30_30_and_15_Frame_Explorer_DG_V17_2ccb21ba87.pdf",
+    "datasheet": "https://static.longi.com/20_L_Gi_LE_PM_T_PMD_059_F130_LR_5_54_HTH_415_435_M_30_30_and_15_Frame_Explorer_DG_V17_2ccb21ba87.pdf",
+    "market": "https://www.elektroshop-bischof.de/longisolar-solarmodul-435-wp-lr5-54hth-435m",
+    "imageSource": "https://www.elektroshop-bischof.de/media/image/product/70179/lg/longisolar-solarmodul-435-wp-lr5-54hth-435m.jpg",
+    "note": {
+      "en": "Values follow the 435 M column of the 415–435 M Explorer reference. Other Hi-MO families and frame revisions have different specifications.",
+      "it": "Valori dalla colonna 435 M del riferimento Explorer 415–435 M. Altre famiglie Hi-MO e revisioni della cornice hanno specifiche diverse."
+    },
+    "application": "stock-solar-residential.webp",
+    "fit": {
+      "en": "Find the right module layout.",
+      "it": "Trova il layout giusto per i moduli."
+    },
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    }
+  },
+  {
+    "id": "fronius-primo-6",
+    "brand": "Fronius",
+    "name": "Primo GEN24 6.0 Plus",
+    "model": "Primo GEN24 6.0 Plus",
+    "category": "inverters",
+    "image": "fronius-primo-6.webp",
+    "description": {
+      "en": "A single-phase 6 kW hybrid inverter for projects that combine rooftop generation with compatible high-voltage storage.",
+      "it": "Un inverter ibrido monofase da 6 kW per progetti che uniscono produzione sul tetto e accumulo ad alta tensione compatibile."
+    },
+    "metrics": [
+      [
+        "6 kW",
+        "Nominal AC output",
+        "Potenza AC nominale"
+      ],
+      [
+        "2 MPPT",
+        "Independent trackers",
+        "Inseguitori indipendenti"
+      ],
+      [
+        "IP66",
+        "Protection rating",
+        "Grado di protezione"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "Primo GEN24 6.0 Plus"
+      ],
+      [
+        "Nominal AC output",
+        "Potenza AC nominale",
+        "6000 W"
+      ],
+      [
+        "Grid phases",
+        "Fasi di rete",
+        "1"
+      ],
+      [
+        "Independent MPPTs",
+        "MPPT indipendenti",
+        "2"
+      ],
+      [
+        "Battery voltage range",
+        "Intervallo tensione batteria",
+        "150–455 V"
+      ],
+      [
+        "Protection",
+        "Protezione",
+        "IP66"
+      ],
+      [
+        "Dimensions (W × H × D)",
+        "Dimensioni (L × A × P)",
+        "474 × 530 × 165 mm"
+      ]
+    ],
+    "features": [
+      [
+        "Single-phase projects",
+        "Progetti monofase",
+        "The Primo reference supplies one AC phase.",
+        "Il riferimento Primo alimenta una fase AC."
+      ],
+      [
+        "Two trackers",
+        "Due inseguitori",
+        "Two MPPTs support separately designed roof strings.",
+        "Due MPPT supportano stringhe progettate separatamente."
+      ],
+      [
+        "Storage planning",
+        "Progetto dell’accumulo",
+        "The battery must be selected from the current approved model list.",
+        "La batteria va scelta dall’elenco aggiornato dei modelli approvati."
+      ]
+    ],
+    "manufacturer": "https://www.fronius.com/en/help-center/solar-energy/products/solar-inverters/gen24/primo-gen24-plus/fronius-primo-gen24-6-0-plus",
+    "datasheet": "https://www.europe-solarstore.com/download/fronius/primo-gen24-plus/Fronius_Primo_GEN24_Plus_datasheet_EN.pdf",
+    "market": "https://www.europe-solarstore.com/solar-inverters/fronius/fronius-primo-gen24-plus/fronius-primo-gen24-6-0-plus.html",
+    "imageSource": "https://www.europe-solarstore.com/media/catalog/product/cache/1/image/363x/040ec09b1e35df139433887a97daa66f/f/r/fronius_primo_gen24_2_1_1_1_1_1.jpg",
+    "note": {
+      "en": "This reference is Primo GEN24 6.0 Plus, not the SC variant. Backup capability needs separate load, battery and switching-equipment checks.",
+      "it": "Il riferimento è Primo GEN24 6.0 Plus, non la variante SC. Il backup richiede verifiche separate su carichi, batteria e dispositivi di commutazione."
+    },
+    "application": "stock-inverter.webp",
+    "fit": {
+      "en": "Match the inverter to the whole system.",
+      "it": "Abbina l’inverter al sistema completo."
+    },
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    }
+  },
+  {
+    "id": "sma-tripower-8",
+    "brand": "SMA",
+    "name": "Sunny Tripower Smart Energy · 8.0",
+    "model": "STP8.0-3SE-40",
+    "category": "inverters",
+    "image": "sma-tripower-8.webp",
+    "description": {
+      "en": "A three-phase 8 kW hybrid inverter with two MPPT inputs and a high-voltage battery interface.",
+      "it": "Un inverter ibrido trifase da 8 kW con due ingressi MPPT e interfaccia per batterie ad alta tensione."
+    },
+    "metrics": [
+      [
+        "8 kW",
+        "Nominal AC output",
+        "Potenza AC nominale"
+      ],
+      [
+        "2 MPPT",
+        "Independent trackers",
+        "Inseguitori indipendenti"
+      ],
+      [
+        "IP65",
+        "Protection rating",
+        "Grado di protezione"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "STP8.0-3SE-40"
+      ],
+      [
+        "Nominal AC output",
+        "Potenza AC nominale",
+        "8000 W"
+      ],
+      [
+        "Grid phases",
+        "Fasi di rete",
+        "3"
+      ],
+      [
+        "Independent MPPTs",
+        "MPPT indipendenti",
+        "2"
+      ],
+      [
+        "Battery voltage range",
+        "Intervallo tensione batteria",
+        "150–600 V"
+      ],
+      [
+        "Maximum efficiency",
+        "Efficienza massima",
+        "98.2%"
+      ],
+      [
+        "Dimensions (W × H × D)",
+        "Dimensioni (L × A × P)",
+        "500 × 598 × 173 mm"
+      ]
+    ],
+    "features": [
+      [
+        "Three-phase architecture",
+        "Architettura trifase",
+        "Designed for a three-phase AC connection.",
+        "Progettato per un collegamento AC trifase."
+      ],
+      [
+        "Separate roof strings",
+        "Stringhe separate",
+        "Two independent trackers support the string design.",
+        "Due inseguitori indipendenti supportano il progetto delle stringhe."
+      ],
+      [
+        "Compatible high-voltage storage",
+        "Accumulo ad alta tensione compatibile",
+        "Battery approval and firmware must be checked for the exact system.",
+        "Approvazione della batteria e firmware vanno verificati per il sistema specifico."
+      ]
+    ],
+    "manufacturer": "https://files.sma.de/assets/278462.pdf",
+    "datasheet": "https://files.sma.de/assets/278462.pdf",
+    "market": "https://casali-energy.com/en/products/inverters/sma-8kw-stp8-0-3se-40",
+    "imageSource": "https://casali-energy.com/media/catalog/f255bb7c-b1ad-441f-a051-1d39c23cf44a.jpg",
+    "note": {
+      "en": "Technical values follow SMA’s STPxx-3SE-40 datasheet, status 07/2025. Retailer values can differ; this is the Smart Energy hybrid, not a standard Sunny Tripower PV inverter.",
+      "it": "Dati dalla scheda SMA STPxx-3SE-40, stato 07/2025. I valori dei rivenditori possono differire: è l’ibrido Smart Energy, non l’inverter FV Sunny Tripower standard."
+    },
+    "application": "stock-inverter.webp",
+    "fit": {
+      "en": "Match the inverter to the whole system.",
+      "it": "Abbina l’inverter al sistema completo."
+    },
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    }
+  },
+  {
+    "id": "byd-hvs-10-2",
+    "brand": "BYD",
+    "name": "Battery-Box Premium HVS 10.2",
+    "model": "HVS 10.2",
+    "category": "batteries",
+    "image": "byd-hvs-10-2.webp",
+    "description": {
+      "en": "A four-module high-voltage LFP storage reference with 10.24 kWh of usable DC energy under the manufacturer’s test conditions.",
+      "it": "Un riferimento di accumulo LFP ad alta tensione a quattro moduli, con 10,24 kWh di energia DC utilizzabile nelle condizioni di prova del produttore."
+    },
+    "metrics": [
+      [
+        "10.24 kWh",
+        "Usable DC energy",
+        "Energia DC utilizzabile"
+      ],
+      [
+        "4 modules",
+        "HVS battery modules",
+        "Moduli batteria HVS"
+      ],
+      [
+        "LFP",
+        "Cell chemistry",
+        "Chimica delle celle"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "HVS 10.2"
+      ],
+      [
+        "Usable DC energy",
+        "Energia DC utilizzabile",
+        "10.24 kWh"
+      ],
+      [
+        "Module count",
+        "Numero moduli",
+        "4"
+      ],
+      [
+        "Module capacity",
+        "Capacità del modulo",
+        "2.56 kWh"
+      ],
+      [
+        "Nominal voltage",
+        "Tensione nominale",
+        "409.6 V"
+      ],
+      [
+        "Chemistry",
+        "Chimica",
+        "LiFePO4"
+      ],
+      [
+        "Protection",
+        "Protezione",
+        "IP55"
+      ]
+    ],
+    "features": [
+      [
+        "Four HVS modules",
+        "Quattro moduli HVS",
+        "Four modules form the referenced battery tower.",
+        "Quattro moduli formano la torre batteria di riferimento."
+      ],
+      [
+        "High-voltage connection",
+        "Collegamento ad alta tensione",
+        "Use a compatible high-voltage battery inverter.",
+        "Usa un inverter per batterie ad alta tensione compatibile."
+      ],
+      [
+        "LFP storage",
+        "Accumulo LFP",
+        "The HVS series uses lithium iron phosphate cells.",
+        "La serie HVS utilizza celle al litio ferro fosfato."
+      ]
+    ],
+    "manufacturer": "https://www.bydbatterybox.com/",
+    "datasheet": "https://www.bydbatterybox.com/uploads/downloads/BCU2.0_BBOX_HVS_Datasheet_EN_V1.0_250328-67ee42d4ced21.pdf",
+    "market": "https://www.europe-solarstore.com/byd-battery-box-premium-hvs-10-2.html",
+    "imageSource": "https://www.europe-solarstore.com/media/catalog/product/cache/1/image/363x/040ec09b1e35df139433887a97daa66f/b/y/byd-battery-box-premium-hvs-10.2.png",
+    "note": {
+      "en": "Usable energy is a DC test value, not guaranteed delivered AC energy. Confirm the BCU generation, inverter list and firmware; the retailer image can show another control-unit revision.",
+      "it": "L’energia utilizzabile è un valore di prova DC, non l’energia AC garantita. Conferma generazione BCU, elenco inverter e firmware; la foto può mostrare un’altra revisione del controllo."
+    },
+    "application": "stock-battery-outdoor.webp",
+    "fit": {
+      "en": "Size storage around your energy needs.",
+      "it": "Dimensiona l’accumulo sui tuoi consumi."
+    },
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    }
+  },
+  {
+    "id": "pylontech-us5000",
+    "brand": "Pylontech",
+    "name": "US5000 · 4.8 kWh",
+    "model": "US5000",
+    "category": "batteries",
+    "image": "pylontech-us5000.webp",
+    "description": {
+      "en": "A 48 V rack-format LFP battery with 4.8 kWh nominal and 4.56 kWh usable energy, for compatible low-voltage storage systems.",
+      "it": "Una batteria LFP in formato rack da 48 V, con 4,8 kWh nominali e 4,56 kWh utilizzabili, per sistemi di accumulo a bassa tensione compatibili."
+    },
+    "metrics": [
+      [
+        "4.8 kWh",
+        "Nominal energy",
+        "Energia nominale"
+      ],
+      [
+        "48 V",
+        "Nominal voltage",
+        "Tensione nominale"
+      ],
+      [
+        "4.56 kWh",
+        "Usable energy",
+        "Energia utilizzabile"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "US5000"
+      ],
+      [
+        "Nominal energy",
+        "Energia nominale",
+        "4.8 kWh"
+      ],
+      [
+        "Usable energy",
+        "Energia utilizzabile",
+        "4.56 kWh"
+      ],
+      [
+        "Nominal voltage",
+        "Tensione nominale",
+        "48 V"
+      ],
+      [
+        "Communication",
+        "Comunicazione",
+        "CAN / RS485"
+      ],
+      [
+        "Dimensions (W × D × H)",
+        "Dimensioni (L × P × A)",
+        "442 × 420 × 161 mm"
+      ],
+      [
+        "Protection",
+        "Protezione",
+        "IP20"
+      ]
+    ],
+    "features": [
+      [
+        "Low-voltage system",
+        "Sistema a bassa tensione",
+        "The 48 V battery is a different system class from high-voltage towers.",
+        "La batteria da 48 V appartiene a una classe diversa dalle torri ad alta tensione."
+      ],
+      [
+        "Rack format",
+        "Formato rack",
+        "A compact horizontal enclosure supports rack-based layouts.",
+        "L’involucro orizzontale compatto supporta layout con rack."
+      ],
+      [
+        "Battery communication",
+        "Comunicazione batteria",
+        "CAN and RS485 support integration with approved equipment.",
+        "CAN e RS485 supportano l’integrazione con apparecchiature approvate."
+      ]
+    ],
+    "manufacturer": "https://en.pylontech.com.cn/products/c23/134.html",
+    "datasheet": "https://en.pylontech.com.cn/products/c23/134.html",
+    "market": "https://www.solargear.eu/en/product/pylontech-us5000/",
+    "imageSource": "https://cdn.shopify.com/s/files/1/2510/0896/files/Pylontech_US5000_4.8kWh_LiFePO4_battery.png?v=1787169819&width=1200",
+    "note": {
+      "en": "Do not connect this 48 V battery to a high-voltage battery input. Confirm the exact US5000 revision, inverter protocol, rack and supplied cables; pictured accessories are not a confirmed package.",
+      "it": "Non collegare questa batteria da 48 V a un ingresso ad alta tensione. Conferma revisione US5000, protocollo inverter, rack e cavi forniti; gli accessori in foto non definiscono la confezione."
+    },
+    "application": "stock-battery-outdoor.webp",
+    "fit": {
+      "en": "Size storage around your energy needs.",
+      "it": "Dimensiona l’accumulo sui tuoi consumi."
+    },
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    }
+  },
+  {
+    "id": "k2-singlehook-3s",
+    "brand": "K2 Systems",
+    "name": "SingleHook 3S",
+    "model": "2003215",
+    "category": "mounting",
+    "image": "k2-singlehook-3s.webp",
+    "description": {
+      "en": "An adjustable roof hook for compatible K2 rail mounting designs on pitched tiled roofs.",
+      "it": "Un gancio regolabile per progetti di montaggio con guide K2 compatibili su tetti inclinati in tegole."
+    },
+    "metrics": [
+      [
+        "3 steps",
+        "Base height adjustment",
+        "Regolazione altezza base"
+      ],
+      [
+        "3S",
+        "SingleHook family",
+        "Famiglia SingleHook"
+      ],
+      [
+        "Al / A2",
+        "Material reference",
+        "Riferimento materiali"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "2003215"
+      ],
+      [
+        "Component",
+        "Componente",
+        "Roof hook / Gancio tetto"
+      ],
+      [
+        "Base adjustment",
+        "Regolazione base",
+        "40 / 47 / 54 mm"
+      ],
+      [
+        "Material",
+        "Materiale",
+        "EN AW-6063 T66 / A2"
+      ],
+      [
+        "Roof type",
+        "Tipo tetto",
+        "Pitched / Inclinato"
+      ],
+      [
+        "Rail reference",
+        "Riferimento guida",
+        "SingleRail / CrossRail"
+      ]
+    ],
+    "features": [
+      [
+        "Adjustable base",
+        "Base regolabile",
+        "Three base positions help adapt the mounting geometry.",
+        "Tre posizioni della base aiutano ad adattare la geometria di montaggio."
+      ],
+      [
+        "Rail connection",
+        "Collegamento alla guida",
+        "The hook includes preassembled rail-connection components.",
+        "Il gancio comprende componenti di collegamento alla guida premontati."
+      ],
+      [
+        "Roof-specific design",
+        "Progetto specifico per il tetto",
+        "Tile shape and rafter conditions determine the final fixing choice.",
+        "Forma delle tegole e condizioni dei travetti determinano il fissaggio definitivo."
+      ]
+    ],
+    "manufacturer": "https://catalogue.k2-systems.com/de/dachhaken-singlehook-3s/2003215",
+    "datasheet": "https://catalogue.k2-systems.com/de/dachhaken-singlehook-3s/2003215",
+    "market": "https://www.solstep.de/produkt/k2-dachhaken-singlehook-3s-sh-10201",
+    "imageSource": "https://catalogue.k2-systems.com/media/f0/40/74/2003215-MD01.jpg?ts=1690975722",
+    "note": {
+      "en": "Base positions follow the current manufacturer product page; older drawings can differ. This is one hook, not a roof kit or a declaration of structural suitability.",
+      "it": "Le posizioni della base seguono la pagina attuale del produttore; disegni precedenti possono differire. È un gancio singolo, non un kit o una dichiarazione di idoneità strutturale."
+    },
+    "application": "stock-mounting.webp",
+    "fit": {
+      "en": "Start with the roof structure.",
+      "it": "Parti dalla struttura del tetto."
+    },
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    }
+  },
+  {
+    "id": "k2-clamp-mc",
+    "brand": "K2 Systems",
+    "name": "Clamp MC · 25–40 mm",
+    "model": "2004146",
+    "category": "mounting",
+    "image": "k2-clamp-mc.webp",
+    "description": {
+      "en": "An aluminium-finish middle clamp for compatible K2 mounting systems and module frames from 25 to 40 mm.",
+      "it": "Un morsetto centrale con finitura alluminio per sistemi K2 compatibili e cornici dei moduli da 25 a 40 mm."
+    },
+    "metrics": [
+      [
+        "25–40 mm",
+        "Module frame height",
+        "Altezza cornice modulo"
+      ],
+      [
+        "MC",
+        "Middle clamp",
+        "Morsetto centrale"
+      ],
+      [
+        "Aluminium",
+        "Finish",
+        "Finitura"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "2004146"
+      ],
+      [
+        "Clamp type",
+        "Tipo morsetto",
+        "MC"
+      ],
+      [
+        "Frame range",
+        "Intervallo cornice",
+        "25–40 mm"
+      ],
+      [
+        "Finish",
+        "Finitura",
+        "Aluminium / Alluminio"
+      ],
+      [
+        "Material reference",
+        "Riferimento materiali",
+        "EN AW-6063 T66 / A2 / PA"
+      ],
+      [
+        "Sales unit",
+        "Unità di vendita",
+        "1 piece / 1 pezzo"
+      ]
+    ],
+    "features": [
+      [
+        "Between modules",
+        "Tra i moduli",
+        "A middle clamp fixes neighbouring module frames to the rail.",
+        "Un morsetto centrale fissa alla guida cornici di moduli adiacenti."
+      ],
+      [
+        "Defined frame range",
+        "Intervallo cornice definito",
+        "The selected component covers frames from 25 to 40 mm.",
+        "Il componente selezionato copre cornici da 25 a 40 mm."
+      ],
+      [
+        "System-specific fit",
+        "Abbinamento al sistema",
+        "Use the approved K2 rail and installation method.",
+        "Usa la guida K2 e il metodo di installazione approvati."
+      ]
+    ],
+    "manufacturer": "https://catalogue.k2-systems.com/fr/k2-clamp-mc-25-40-mm/2004146",
+    "datasheet": "https://www.mg-solar-shop.com/_datasheets/113419-datenblatt-k2-systems-2004146.pdf",
+    "market": "https://www.rexel.de/Kategorien/Photovoltaik/Photovoltaik-Verbindungs--und-Befestigungselement/K2-Clamp-MC-25-40%2C-K2-Clamp-MC-25-40/p/9017566",
+    "imageSource": "https://catalogue.k2-systems.com/media/96/3b/55/2004146-MD01.jpg?ts=1691492279",
+    "note": {
+      "en": "The manufacturer excludes K2 Dome 6 compatibility. Per-piece preview unit; supplier minimum pack quantities must be confirmed.",
+      "it": "Il produttore esclude la compatibilità con K2 Dome 6. Unità di anteprima per pezzo; conferma le confezioni minime del fornitore."
+    },
+    "application": "stock-mounting.webp",
+    "fit": {
+      "en": "Start with the roof structure.",
+      "it": "Parti dalla struttura del tetto."
+    },
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    }
+  },
+  {
+    "id": "k2-clamp-ec",
+    "brand": "K2 Systems",
+    "name": "Clamp EC · 25–40 mm",
+    "model": "2004543",
+    "category": "mounting",
+    "image": "k2-clamp-ec.webp",
+    "description": {
+      "en": "An end clamp for the edge of a module row, covering compatible 25–40 mm frames in supported K2 systems.",
+      "it": "Un morsetto terminale per il bordo di una fila di moduli, per cornici compatibili da 25 a 40 mm nei sistemi K2 supportati."
+    },
+    "metrics": [
+      [
+        "25–40 mm",
+        "Module frame height",
+        "Altezza cornice modulo"
+      ],
+      [
+        "EC",
+        "End clamp",
+        "Morsetto terminale"
+      ],
+      [
+        "90 g",
+        "Reference weight",
+        "Peso di riferimento"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "2004543"
+      ],
+      [
+        "Clamp type",
+        "Tipo morsetto",
+        "EC"
+      ],
+      [
+        "Frame range",
+        "Intervallo cornice",
+        "25–40 mm"
+      ],
+      [
+        "Weight",
+        "Peso",
+        "0.09 kg"
+      ],
+      [
+        "Material reference",
+        "Riferimento materiali",
+        "EN AW-6063 T66 / stainless steel / thermoplastic"
+      ],
+      [
+        "Sales unit",
+        "Unità di vendita",
+        "1 piece / 1 pezzo"
+      ]
+    ],
+    "features": [
+      [
+        "At the row edge",
+        "Al bordo della fila",
+        "End clamps secure the outer module frame.",
+        "I morsetti terminali fissano la cornice esterna del modulo."
+      ],
+      [
+        "25–40 mm frames",
+        "Cornici da 25 a 40 mm",
+        "Check frame height and approved clamping zones on the module.",
+        "Verifica altezza della cornice e zone di serraggio approvate sul modulo."
+      ],
+      [
+        "Identifiable reference",
+        "Riferimento identificabile",
+        "The selected part number is 2004543.",
+        "Il codice del componente selezionato è 2004543."
+      ]
+    ],
+    "manufacturer": "https://catalogue.k2-systems.com/en-uk/k2-clamp-ec-25-40/2004543",
+    "datasheet": "https://densys-pv5.de/SupplyImages/import/K2-A08835-UKS-DATAFS-ENU.pdf",
+    "market": "https://solarcraft.eu/en/k2-systems-universal-end-clamp-25-40-2004543.html",
+    "imageSource": "https://catalogue.k2-systems.com/media/aa/fa/74/2004543-MD01.jpg?ts=1749195169",
+    "note": {
+      "en": "Not compatible with K2 Dome 6. The selected end clamp is not a substitute for a middle clamp; rail and module approvals still apply.",
+      "it": "Non compatibile con K2 Dome 6. Il morsetto terminale non sostituisce un morsetto centrale; valgono le approvazioni della guida e del modulo."
+    },
+    "application": "stock-mounting.webp",
+    "fit": {
+      "en": "Start with the roof structure.",
+      "it": "Parti dalla struttura del tetto."
+    },
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    }
+  },
+  {
+    "id": "staubli-evo2-pair",
+    "brand": "Stäubli",
+    "name": "MC4-Evo 2 · connector pair",
+    "model": "32.0086P0001-UR + 32.0087P0001-UR",
+    "category": "cables",
+    "image": "staubli-evo2-pair.webp",
+    "description": {
+      "en": "A matched MC4-Evo 2 plug-and-socket set for the specified 4–6 mm² cable and gland range.",
+      "it": "Una coppia di connettori MC4-Evo 2 maschio e femmina per la sezione cavo e l’intervallo pressacavo specificati da 4 a 6 mm²."
+    },
+    "metrics": [
+      [
+        "4–6 mm²",
+        "Conductor cross-section",
+        "Sezione conduttore"
+      ],
+      [
+        "4.7–6.4 mm",
+        "Cable outer diameter",
+        "Diametro esterno cavo"
+      ],
+      [
+        "1 pair",
+        "One sales unit",
+        "Una unità di vendita"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "32.0086P0001-UR + 32.0087P0001-UR"
+      ],
+      [
+        "Connector family",
+        "Famiglia connettori",
+        "MC4-Evo 2 /6I-UR"
+      ],
+      [
+        "Conductor cross-section",
+        "Sezione conduttore",
+        "4–6 mm²"
+      ],
+      [
+        "Cable outer diameter",
+        "Diametro esterno cavo",
+        "4.7–6.4 mm"
+      ],
+      [
+        "Socket reference",
+        "Codice femmina",
+        "32.0086P0001-UR"
+      ],
+      [
+        "Plug reference",
+        "Codice maschio",
+        "32.0087P0001-UR"
+      ],
+      [
+        "Sales unit",
+        "Unità di vendita",
+        "1 matched pair / 1 coppia abbinata"
+      ]
+    ],
+    "features": [
+      [
+        "A matched pair",
+        "Una coppia abbinata",
+        "One sales unit contains one plug and one socket.",
+        "Una unità di vendita contiene un connettore maschio e uno femmina."
+      ],
+      [
+        "Cable fit matters",
+        "Il cavo deve essere adatto",
+        "Check both conductor cross-section and jacket diameter.",
+        "Verifica sia la sezione del conduttore sia il diametro della guaina."
+      ],
+      [
+        "Correct assembly tools",
+        "Utensili corretti",
+        "Follow Stäubli’s assembly instructions and approved tooling.",
+        "Segui le istruzioni Stäubli e usa gli utensili approvati."
+      ]
+    ],
+    "manufacturer": "https://www.staubli.com/lp/ecs/id/cable-couplers.html",
+    "datasheet": "https://www.memodo.cz/mwdownloads/9b766f8f10995fb5a1d87bef3d471b59",
+    "market": "https://www.emc-direct.de/en/connection-technology/solar-plug/plug-sets/4414/staeubli-mc4-evo2/6i-ur-set-plug-socket",
+    "imageSource": "https://www.emc-direct.de/media/image/1b/5c/d9/M-KVB-SET-PVKXE-6I-jpg-M-KVB-SET-PVKXE-6I-01.jpg",
+    "note": {
+      "en": "These are the /6I-UR variants, not every MC4-Evo 2 gland size. Do not mix connector manufacturers or assume that a connector fits solely because the cable is 6 mm².",
+      "it": "Sono le varianti /6I-UR, non tutte le misure MC4-Evo 2. Non mescolare produttori e non presumere l’idoneità basandoti solo sulla sezione da 6 mm²."
+    },
+    "application": "stock-electrical.webp",
+    "fit": {
+      "en": "Plan every electrical connection.",
+      "it": "Pianifica ogni collegamento elettrico."
+    },
+    "unit": "pair",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    }
+  },
+  {
+    "id": "lapp-red-6mm",
+    "brand": "LAPP",
+    "name": "Solar cable · red · 6 mm² · 100 m",
+    "model": "1023775 · H1Z2Z2-K · red",
+    "category": "cables",
+    "image": "lapp-red-6mm.webp",
+    "description": {
+      "en": "The red single-core 6 mm² H1Z2Z2-K PV cable reference, presented as one 100 m roll for project cable planning.",
+      "it": "Il riferimento di cavo FV H1Z2Z2-K rosso unipolare da 6 mm², proposto come una bobina da 100 m per il progetto dei cablaggi."
+    },
+    "metrics": [
+      [
+        "6 mm²",
+        "Cross-section",
+        "Sezione"
+      ],
+      [
+        "100 m",
+        "One sales unit",
+        "Una unità di vendita"
+      ],
+      [
+        "Red",
+        "Selected colour",
+        "Colore selezionato"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "1023775 · H1Z2Z2-K · red"
+      ],
+      [
+        "Manufacturer reference",
+        "Codice produttore",
+        "1023775"
+      ],
+      [
+        "Cable type",
+        "Tipo cavo",
+        "H1Z2Z2-K"
+      ],
+      [
+        "Cross-section",
+        "Sezione",
+        "6 mm²"
+      ],
+      [
+        "Core count",
+        "Numero conduttori",
+        "1"
+      ],
+      [
+        "Colour",
+        "Colore",
+        "Red / Rosso"
+      ],
+      [
+        "Sales unit",
+        "Unità di vendita",
+        "100 m roll / Bobina 100 m"
+      ]
+    ],
+    "features": [
+      [
+        "Red outer sheath",
+        "Guaina esterna rossa",
+        "The selected order reference is the red cable.",
+        "Il riferimento selezionato è il cavo rosso."
+      ],
+      [
+        "A complete roll",
+        "Una bobina intera",
+        "Quantity one means a 100 m roll, not one metre.",
+        "Quantità uno significa una bobina da 100 m, non un metro."
+      ],
+      [
+        "Designed cable route",
+        "Percorso cavo progettato",
+        "Route length, voltage drop and installation method determine the final cable choice.",
+        "Lunghezza, caduta di tensione e posa determinano la scelta finale del cavo."
+      ]
+    ],
+    "manufacturer": "https://www.lapp.ch/fr/item/h1z2z2-k-optimierte-version-1x6-rd%3B1023775",
+    "datasheet": "https://www.lapp.ch/file/366/Erneuerbare%20Energie/h1z2z2-k.pdf",
+    "market": "https://uk.rs-online.com/web/p/control-cable/2804333",
+    "imageSource": "https://www.lapp.ch/thumbor/IjS9K_JSHEFDL0CX9QXqzDMEMt4=/fit-in/1200x900/filters:fill(white,1):cachevalid(2020-01-30T14:24:11.517159):strip_icc():strip_exif():format(webp)/Artikelbilder/01/0104/010492/010492%20WGR.tif",
+    "note": {
+      "en": "This reference is one red 100 m roll. The series photograph also shows other colours, which are not included. Verify cable outer diameter against the chosen connector gland.",
+      "it": "Il riferimento è una bobina rossa da 100 m. La foto di serie mostra anche altri colori, non inclusi. Verifica il diametro esterno con il pressacavo del connettore."
+    },
+    "application": "stock-electrical.webp",
+    "fit": {
+      "en": "Plan every electrical connection.",
+      "it": "Pianifica ogni collegamento elettrico."
+    },
+    "unit": "roll100m",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    },
+    "imageCaption": {
+      "en": "Cable series image · selected: red, 6 mm², one 100 m roll",
+      "it": "Immagine della serie · selezionato: rosso, 6 mm², una bobina da 100 m"
+    }
+  },
+  {
+    "id": "fronius-meter-ts65",
+    "brand": "Fronius",
+    "name": "Smart Meter TS 65A-3",
+    "model": "Smart Meter TS 65A-3",
+    "category": "monitoring",
+    "image": "fronius-meter-ts65.webp",
+    "description": {
+      "en": "A three-phase bidirectional energy meter with Modbus RTU communication for a compatible Fronius monitoring design.",
+      "it": "Un contatore bidirezionale trifase con comunicazione Modbus RTU per un progetto di monitoraggio Fronius compatibile."
+    },
+    "metrics": [
+      [
+        "3 × 65 A",
+        "Maximum current",
+        "Corrente massima"
+      ],
+      [
+        "RS485",
+        "Communication bus",
+        "Bus di comunicazione"
+      ],
+      [
+        "3 DIN",
+        "Module width",
+        "Larghezza moduli"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "Smart Meter TS 65A-3"
+      ],
+      [
+        "Maximum current",
+        "Corrente massima",
+        "3 × 65 A"
+      ],
+      [
+        "Grid voltage",
+        "Tensione di rete",
+        "208–400 V"
+      ],
+      [
+        "Interface",
+        "Interfaccia",
+        "Modbus RTU / RS485"
+      ],
+      [
+        "Accuracy class",
+        "Classe di precisione",
+        "1"
+      ],
+      [
+        "Dimensions (H × W × D)",
+        "Dimensioni (A × L × P)",
+        "91.5 × 53.8 × 63 mm"
+      ],
+      [
+        "Mounting",
+        "Montaggio",
+        "DIN · indoor / interno"
+      ]
+    ],
+    "features": [
+      [
+        "Two-way measurement",
+        "Misura bidirezionale",
+        "Measure import and export at the designed metering point.",
+        "Misura prelievo e immissione nel punto di misura previsto."
+      ],
+      [
+        "Modbus RTU link",
+        "Collegamento Modbus RTU",
+        "A wired RS485 bus links the meter to compatible equipment.",
+        "Un bus cablato RS485 collega il contatore alle apparecchiature compatibili."
+      ],
+      [
+        "Cabinet installation",
+        "Installazione nel quadro",
+        "The meter uses a three-module DIN-rail enclosure.",
+        "Il contatore utilizza un involucro da tre moduli su guida DIN."
+      ]
+    ],
+    "manufacturer": "https://www.fronius.com/en/help-center/solar-energy/products/monitoring-control/solutions/smart-meter/fronius-smart-meter-ts-65a-3",
+    "datasheet": "https://www.europe-solarstore.com/download/fronius/monitoring-and-control/Fronius_Smart_Meter_TS_65A-3_datasheet.pdf",
+    "market": "https://www.europe-solarstore.com/accessories/monitoring/fronius/fronius-smart-meter-ts-65a-3.html",
+    "imageSource": "https://www.europe-solarstore.com/media/catalog/product/cache/1/image/363x/040ec09b1e35df139433887a97daa66f/f/r/fronius_smart_meter_ts_65a-3.jpg",
+    "note": {
+      "en": "Use the TS 65A-3 column, not TS 100A-1 or TS 5kA-3. Installation is indoors; confirm meter placement, inverter support and RS485 wiring.",
+      "it": "Usa la colonna TS 65A-3, non TS 100A-1 o TS 5kA-3. Installazione all’interno: conferma punto di misura, supporto inverter e cablaggio RS485."
+    },
+    "application": "stock-inspection.webp",
+    "fit": {
+      "en": "Make the energy flows visible.",
+      "it": "Rendi visibili i flussi di energia."
+    },
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    }
+  },
+  {
+    "id": "sungrow-winet-s2",
+    "brand": "Sungrow",
+    "name": "WiNet-S2",
+    "model": "WiNet-S2",
+    "category": "monitoring",
+    "image": "sungrow-winet-s2.webp",
+    "description": {
+      "en": "A compact WLAN and Ethernet communication accessory for supported Sungrow inverter hardware versions.",
+      "it": "Un accessorio di comunicazione compatto WLAN ed Ethernet per versioni hardware supportate degli inverter Sungrow."
+    },
+    "metrics": [
+      [
+        "WLAN / LAN",
+        "Connectivity",
+        "Connessione"
+      ],
+      [
+        "IP66",
+        "Protection rating",
+        "Grado di protezione"
+      ],
+      [
+        "1 device",
+        "Supported device count",
+        "Numero dispositivi"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "WiNet-S2"
+      ],
+      [
+        "Supported device count",
+        "Numero dispositivi",
+        "1"
+      ],
+      [
+        "Ethernet",
+        "Ethernet",
+        "10 / 100 Mbps"
+      ],
+      [
+        "WLAN",
+        "WLAN",
+        "2.4 GHz · 802.11 b/g/n"
+      ],
+      [
+        "Protection",
+        "Protezione",
+        "IP66"
+      ],
+      [
+        "Dimensions (W × H × D)",
+        "Dimensioni (L × A × P)",
+        "48 × 132 × 36 mm"
+      ],
+      [
+        "Typical consumption",
+        "Consumo tipico",
+        "1.3 W"
+      ]
+    ],
+    "features": [
+      [
+        "Wired or wireless",
+        "Cablato o wireless",
+        "Choose Ethernet or WLAN according to the installation network.",
+        "Scegli Ethernet o WLAN in base alla rete disponibile."
+      ],
+      [
+        "Compact accessory",
+        "Accessorio compatto",
+        "The module attaches to a supported inverter interface.",
+        "Il modulo si collega a un’interfaccia inverter supportata."
+      ],
+      [
+        "Version-specific selection",
+        "Scelta della versione",
+        "Match the communication module to the inverter hardware and firmware.",
+        "Abbina il modulo all’hardware e al firmware dell’inverter."
+      ]
+    ],
+    "manufacturer": "https://www.sungrowpower.com/en/products/intelligent-gateway/winet-s2",
+    "datasheet": "https://solsol.eu/file/view/2424/sungrow_ds_winet-s2_datasheet_v1_20230227_en.pdf",
+    "market": "https://pvshop.eu/Sungrow-WiNet-S2-Communication-Module",
+    "imageSource": "https://pvshop.eu/environment/cache/images/productGfx_5170_500_500/Sungrow-WiNet-S2-Communication-Module---Version-V11-for-SG-inverter.webp",
+    "note": {
+      "en": "The source photo is the V11 version listed for SG inverters. Confirm the precise version and compatibility before sourcing; this is not a universal Sungrow adapter.",
+      "it": "La foto di riferimento è la versione V11 indicata per inverter SG. Conferma versione esatta e compatibilità prima della fornitura: non è un adattatore Sungrow universale."
+    },
+    "application": "stock-inspection.webp",
+    "fit": {
+      "en": "Make the energy flows visible.",
+      "it": "Rendi visibili i flussi di energia."
+    },
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    }
+  },
+  {
+    "id": "sma-home-manager",
+    "brand": "SMA",
+    "name": "Sunny Home Manager 2.0",
+    "model": "HM-20",
+    "category": "monitoring",
+    "image": "sma-home-manager.webp",
+    "description": {
+      "en": "An energy-management and metering device for compatible SMA home systems, connected to the local network by Ethernet.",
+      "it": "Un dispositivo di gestione e misura dell’energia per sistemi domestici SMA compatibili, collegato alla rete locale tramite Ethernet."
+    },
+    "metrics": [
+      [
+        "63 A",
+        "Direct measurement limit",
+        "Limite misura diretta"
+      ],
+      [
+        "Ethernet",
+        "Router connection",
+        "Collegamento router"
+      ],
+      [
+        "4 DIN",
+        "Module width",
+        "Larghezza moduli"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "HM-20"
+      ],
+      [
+        "Model reference",
+        "Codice modello",
+        "HM-20"
+      ],
+      [
+        "Network",
+        "Rete",
+        "Ethernet · RJ45 · 10/100 Mbps"
+      ],
+      [
+        "Direct measurement limit",
+        "Limite misura diretta",
+        "63 A"
+      ],
+      [
+        "Nominal voltage",
+        "Tensione nominale",
+        "230 / 400 V"
+      ],
+      [
+        "Dimensions (W × H × D)",
+        "Dimensioni (L × A × P)",
+        "70 × 88 × 65 mm"
+      ],
+      [
+        "Mounting",
+        "Montaggio",
+        "DIN · indoor / interno"
+      ]
+    ],
+    "features": [
+      [
+        "Energy flow overview",
+        "Panoramica dei flussi energetici",
+        "Combine measurement with management of supported devices.",
+        "Combina la misura con la gestione dei dispositivi supportati."
+      ],
+      [
+        "Local Ethernet link",
+        "Collegamento Ethernet locale",
+        "Connect the device to the installation’s network router.",
+        "Collega il dispositivo al router della rete dell’impianto."
+      ],
+      [
+        "Cabinet format",
+        "Formato da quadro",
+        "A four-module enclosure suits a planned DIN-rail cabinet layout.",
+        "L’involucro da quattro moduli si inserisce in un quadro DIN progettato."
+      ]
+    ],
+    "manufacturer": "https://www.sma.de/en/products/energy-management/sunny-home-manager",
+    "datasheet": "https://www.europe-solarstore.com/download/sma/monitoring/SMA-Sunny-Home-Manager-2.0-datasheet.pdf",
+    "market": "https://www.europe-solarstore.com/sma-sunny-home-manager-2-0.html",
+    "imageSource": "https://www.europe-solarstore.com/media/catalog/product/cache/1/image/363x/040ec09b1e35df139433887a97daa66f/s/m/sma-sunny-home-manager-2.0.png",
+    "note": {
+      "en": "Electrical dimensions follow the HM-20 reference datasheet. Portal features and supported appliances depend on current firmware and regional services. External CTs are required where the installation exceeds direct measurement limits.",
+      "it": "I dati elettrici seguono la scheda HM-20. Portale e apparecchi supportati dipendono da firmware e servizi regionali. Oltre i limiti di misura diretta servono trasformatori di corrente esterni."
+    },
+    "application": "stock-inspection.webp",
+    "fit": {
+      "en": "Make the energy flows visible.",
+      "it": "Rendi visibili i flussi di energia."
+    },
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "fitText": {
+      "en": "Add the model and quantity to your list. Your installer should check the complete configuration, electrical design and installation conditions before equipment is selected.",
+      "it": "Aggiungi modello e quantità alla lista. Il tuo installatore deve verificare configurazione completa, progetto elettrico e condizioni di installazione prima della scelta definitiva."
+    }
+  },
+  {
+    "id": "k2-railconnector-36-50",
+    "brand": "K2 Systems",
+    "name": "SingleRail 36/50 RailConnector",
+    "model": "2003605",
+    "category": "mounting",
+    "image": "k2-railconnector.webp",
+    "description": {
+      "en": "An insert connector for joining compatible SingleRail 36, 36 light or 50 rails.",
+      "it": "Un connettore a inserimento per unire guide compatibili SingleRail 36, 36 light o 50."
+    },
+    "metrics": [
+      [
+        "36 / 50",
+        "Rail family",
+        "Famiglia guide"
+      ],
+      [
+        "Al / inox",
+        "Materials",
+        "Materiali"
+      ],
+      [
+        "10",
+        "Manufacturer pack · pieces",
+        "Confezione produttore · pezzi"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "2003605"
+      ],
+      [
+        "Rail family",
+        "Famiglia guide",
+        "SingleRail 36 / 36 light / 50"
+      ],
+      [
+        "Manufacturer packing",
+        "Confezione produttore",
+        "10 pieces"
+      ],
+      [
+        "Local request unit",
+        "Unità della richiesta locale",
+        "1 piece / 1 pezzo"
+      ]
+    ],
+    "features": [
+      [
+        "A specific reference",
+        "Un riferimento preciso",
+        "The model is identified separately from the quantity required for your roof.",
+        "Il modello è identificato separatamente dalla quantità richiesta per il tetto."
+      ],
+      [
+        "Reviewed with the project",
+        "Verificato con il progetto",
+        "Confirm the mounting design, electrical arrangement and supplied version before selecting the part.",
+        "Conferma progetto di montaggio, schema elettrico e versione fornita prima di scegliere il componente."
+      ],
+      [
+        "Traceable documentation",
+        "Documentazione rintracciabile",
+        "Original references are linked below for your installer and sourcing discussion.",
+        "I riferimenti originali sono collegati sotto per la verifica con installatore e fornitore."
+      ]
+    ],
+    "note": {
+      "en": "Current connector reference 2003605; do not silently substitute the older 2001976 set. Joint locations, permitted rail lengths and the quantity must follow the roof design. Manufacturer pack: 10; local requests count individual pieces, packaging to confirm.",
+      "it": "Riferimento attuale 2003605; non sostituirlo automaticamente con il vecchio set 2001976. Posizioni dei giunti, lunghezze ammesse e quantità seguono il progetto. Confezione produttore: 10; la richiesta locale conta singoli pezzi, confezione da confermare."
+    },
+    "application": "stock-mounting.webp",
+    "fit": {
+      "en": "The detail that completes the list.",
+      "it": "Il dettaglio che completa la lista."
+    },
+    "fitText": {
+      "en": "Request the required quantity after the project has been reviewed. Price, availability and supply packaging require confirmation.",
+      "it": "Richiedi la quantità necessaria dopo la verifica del progetto. Prezzo, disponibilità e confezione di fornitura sono da confermare."
+    },
+    "manufacturer": "https://catalogue.k2-systems.com/en/singlerail-36-50-railconnector/2003605",
+    "datasheet": "https://catalogue.k2-systems.com/en/singlerail-36-50-railconnector/2003605",
+    "market": "https://catalogue.k2-systems.com/en/singlerail-36-50-railconnector/2003605",
+    "imageSource": "https://catalogue.k2-systems.com/en/singlerail-36-50-railconnector/2003605",
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "imageCaption": {
+      "en": "Product reference image · supply packaging to confirm",
+      "it": "Immagine di riferimento · confezione di fornitura da confermare"
+    }
+  },
+  {
+    "id": "k2-endcap-36",
+    "brand": "K2 Systems",
+    "name": "EndCap · SingleRail 36",
+    "model": "1004767",
+    "category": "mounting",
+    "image": "k2-endcap.webp",
+    "description": {
+      "en": "A rail end cap reference for SingleRail 36 and compatible profiles.",
+      "it": "Un riferimento di tappo terminale per SingleRail 36 e profili compatibili."
+    },
+    "metrics": [
+      [
+        "36",
+        "Rail family",
+        "Famiglia guida"
+      ],
+      [
+        "PA",
+        "Material family",
+        "Famiglia materiale"
+      ],
+      [
+        "100",
+        "Manufacturer pack · pieces",
+        "Confezione produttore · pezzi"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "1004767"
+      ],
+      [
+        "Rail family",
+        "Famiglia guida",
+        "SingleRail 36 / 36 light / CrossRail 36"
+      ],
+      [
+        "Manufacturer packing",
+        "Confezione produttore",
+        "100 pieces"
+      ],
+      [
+        "Local request unit",
+        "Unità della richiesta locale",
+        "1 piece / 1 pezzo"
+      ]
+    ],
+    "features": [
+      [
+        "A specific reference",
+        "Un riferimento preciso",
+        "The model is identified separately from the quantity required for your roof.",
+        "Il modello è identificato separatamente dalla quantità richiesta per il tetto."
+      ],
+      [
+        "Reviewed with the project",
+        "Verificato con il progetto",
+        "Confirm the mounting design, electrical arrangement and supplied version before selecting the part.",
+        "Conferma progetto di montaggio, schema elettrico e versione fornita prima di scegliere il componente."
+      ],
+      [
+        "Traceable documentation",
+        "Documentazione rintracciabile",
+        "Original references are linked below for your installer and sourcing discussion.",
+        "I riferimenti originali sono collegati sotto per la verifica con installatore e fornitore."
+      ]
+    ],
+    "note": {
+      "en": "An optional end finishing accessory, not a structural rail connector. Determine the number of exposed rail ends from the layout. Manufacturer pack: 100; local requests count pieces, supply packaging to confirm.",
+      "it": "Accessorio opzionale di finitura, non un giunto strutturale. Determina i terminali esposti dal layout. Confezione produttore: 100; la richiesta locale conta pezzi, confezione da confermare."
+    },
+    "application": "stock-mounting.webp",
+    "fit": {
+      "en": "The detail that completes the list.",
+      "it": "Il dettaglio che completa la lista."
+    },
+    "fitText": {
+      "en": "Request the required quantity after the project has been reviewed. Price, availability and supply packaging require confirmation.",
+      "it": "Richiedi la quantità necessaria dopo la verifica del progetto. Prezzo, disponibilità e confezione di fornitura sono da confermare."
+    },
+    "manufacturer": "https://catalogue.k2-systems.com/en/endcap-for-singlerail-36/1004767",
+    "datasheet": "https://catalogue.k2-systems.com/en/endcap-for-singlerail-36/1004767",
+    "market": "https://catalogue.k2-systems.com/en/endcap-for-singlerail-36/1004767",
+    "imageSource": "https://catalogue.k2-systems.com/en/endcap-for-singlerail-36/1004767",
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "imageCaption": {
+      "en": "Product reference image · supply packaging to confirm",
+      "it": "Immagine di riferimento · confezione di fornitura da confermare"
+    }
+  },
+  {
+    "id": "k2-wood-screw-100",
+    "brand": "K2 Systems",
+    "name": "Wood screw · 8 × 100 mm",
+    "model": "2004112",
+    "category": "mounting",
+    "image": "k2-screw.webp",
+    "description": {
+      "en": "An A2 stainless steel wood screw reference for suitable timber roof connections.",
+      "it": "Un riferimento di vite per legno in acciaio inox A2 per collegamenti idonei su struttura in legno."
+    },
+    "metrics": [
+      [
+        "8 mm",
+        "Diameter",
+        "Diametro"
+      ],
+      [
+        "100 mm",
+        "Length",
+        "Lunghezza"
+      ],
+      [
+        "50",
+        "Manufacturer pack · pieces",
+        "Confezione produttore · pezzi"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "2004112"
+      ],
+      [
+        "Diameter",
+        "Diametro",
+        "8 mm"
+      ],
+      [
+        "Length",
+        "Lunghezza",
+        "100 mm"
+      ],
+      [
+        "Material",
+        "Materiale",
+        "A2 stainless steel"
+      ],
+      [
+        "Manufacturer packing",
+        "Confezione produttore",
+        "50 pieces"
+      ]
+    ],
+    "features": [
+      [
+        "A specific reference",
+        "Un riferimento preciso",
+        "The model is identified separately from the quantity required for your roof.",
+        "Il modello è identificato separatamente dalla quantità richiesta per il tetto."
+      ],
+      [
+        "Reviewed with the project",
+        "Verificato con il progetto",
+        "Confirm the mounting design, electrical arrangement and supplied version before selecting the part.",
+        "Conferma progetto di montaggio, schema elettrico e versione fornita prima di scegliere il componente."
+      ],
+      [
+        "Traceable documentation",
+        "Documentazione rintracciabile",
+        "Original references are linked below for your installer and sourcing discussion.",
+        "I riferimenti originali sono collegati sotto per la verifica con installatore e fornitore."
+      ]
+    ],
+    "note": {
+      "en": "Conditional timber-roof reference, not a universal roof fixing. Screw length, embedment, edge distances and quantity require structural selection. Concrete and metal substrates need their own fixing design. Manufacturer pack: 50; local requests count individual pieces.",
+      "it": "Riferimento condizionato alla struttura in legno, non fissaggio universale. Lunghezza, ancoraggio, distanze dai bordi e quantità richiedono scelta strutturale. Supporti in calcestruzzo o metallo richiedono un progetto di fissaggio dedicato. Confezione produttore: 50; richiesta locale in pezzi."
+    },
+    "application": "stock-mounting.webp",
+    "fit": {
+      "en": "The detail that completes the list.",
+      "it": "Il dettaglio che completa la lista."
+    },
+    "fitText": {
+      "en": "Request the required quantity after the project has been reviewed. Price, availability and supply packaging require confirmation.",
+      "it": "Richiedi la quantità necessaria dopo la verifica del progetto. Prezzo, disponibilità e confezione di fornitura sono da confermare."
+    },
+    "manufacturer": "https://catalogue.k2-systems.com/en/self-drilling-wood-screw-oe-8-0-mm/2004112",
+    "datasheet": "https://catalogue.k2-systems.com/en/self-drilling-wood-screw-oe-8-0-mm/2004112",
+    "market": "https://www.greeneconomy.it/it/strutture/1451-k2-systems-sc-tc-8x100.html",
+    "imageSource": "https://www.greeneconomy.it/it/strutture/1451-k2-systems-sc-tc-8x100.html",
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "imageCaption": {
+      "en": "Product reference image · supply packaging to confirm",
+      "it": "Immagine di riferimento · confezione di fornitura da confermare"
+    }
+  },
+  {
+    "id": "k2-terragrif-ql",
+    "brand": "K2 Systems",
+    "name": "TerraGrif QL",
+    "model": "2004231",
+    "category": "mounting",
+    "image": "k2-terra-ql.webp",
+    "description": {
+      "en": "A bonding accessory reference for compatible K2 mounting assemblies and module clamps.",
+      "it": "Un riferimento di accessorio equipotenziale per strutture K2 e morsetti compatibili."
+    },
+    "metrics": [
+      [
+        "QL",
+        "Product family",
+        "Famiglia prodotto"
+      ],
+      [
+        "25–40",
+        "Compatible K2 clamp family",
+        "Famiglia morsetto K2 compatibile"
+      ],
+      [
+        "1 piece",
+        "Request unit",
+        "Unità della richiesta"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "2004231"
+      ],
+      [
+        "Compatible clamp family",
+        "Famiglia morsetto compatibile",
+        "K2 Clamp 25–40"
+      ],
+      [
+        "Purpose",
+        "Funzione",
+        "Equipotential bonding / Collegamento equipotenziale"
+      ]
+    ],
+    "features": [
+      [
+        "A specific reference",
+        "Un riferimento preciso",
+        "The model is identified separately from the quantity required for your roof.",
+        "Il modello è identificato separatamente dalla quantità richiesta per il tetto."
+      ],
+      [
+        "Reviewed with the project",
+        "Verificato con il progetto",
+        "Confirm the mounting design, electrical arrangement and supplied version before selecting the part.",
+        "Conferma progetto di montaggio, schema elettrico e versione fornita prima di scegliere il componente."
+      ],
+      [
+        "Traceable documentation",
+        "Documentazione rintracciabile",
+        "Original references are linked below for your installer and sourcing discussion.",
+        "I riferimenti originali sono collegati sotto per la verifica con installatore e fornitore."
+      ]
+    ],
+    "note": {
+      "en": "Confirm the module frame and clamp approval before selection. This contact accessory does not replace the complete protective-earth conductor, earth connection or lightning protection design.",
+      "it": "Conferma approvazione della cornice e del morsetto prima della scelta. Questo contatto non sostituisce il conduttore di protezione, il collegamento a terra o il progetto di protezione dai fulmini."
+    },
+    "application": "stock-mounting.webp",
+    "fit": {
+      "en": "The detail that completes the list.",
+      "it": "Il dettaglio che completa la lista."
+    },
+    "fitText": {
+      "en": "Request the required quantity after the project has been reviewed. Price, availability and supply packaging require confirmation.",
+      "it": "Richiedi la quantità necessaria dopo la verifica del progetto. Prezzo, disponibilità e confezione di fornitura sono da confermare."
+    },
+    "manufacturer": "https://catalogue.k2-systems.com/en/terragrif-ql/2004231",
+    "datasheet": "https://catalogue.k2-systems.com/en/terragrif-ql/2004231",
+    "market": "https://catalogue.k2-systems.com/en/terragrif-ql/2004231",
+    "imageSource": "https://catalogue.k2-systems.com/en/terragrif-ql/2004231",
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "imageCaption": {
+      "en": "Product reference image · supply packaging to confirm",
+      "it": "Immagine di riferimento · confezione di fornitura da confermare"
+    }
+  },
+  {
+    "id": "k2-omega-clip",
+    "brand": "K2 Systems",
+    "name": "OMEGA D · cable clip",
+    "model": "1005394",
+    "category": "mounting",
+    "image": "k2-omega.webp",
+    "description": {
+      "en": "A UV-stabilised polypropylene clip reference for retaining solar cables at compatible rail profiles.",
+      "it": "Un riferimento di clip in polipropilene stabilizzato UV per trattenere i cavi FV su profili guida compatibili."
+    },
+    "metrics": [
+      [
+        "OMEGA D",
+        "Clip family",
+        "Famiglia clip"
+      ],
+      [
+        "PP",
+        "Material",
+        "Materiale"
+      ],
+      [
+        "100",
+        "Manufacturer pack · pieces",
+        "Confezione produttore · pezzi"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "1005394"
+      ],
+      [
+        "Material",
+        "Materiale",
+        "UV-stabilised polypropylene"
+      ],
+      [
+        "Rail attachment",
+        "Fissaggio alla guida",
+        "C-chamber"
+      ],
+      [
+        "Manufacturer packing",
+        "Confezione produttore",
+        "100 pieces"
+      ]
+    ],
+    "features": [
+      [
+        "A specific reference",
+        "Un riferimento preciso",
+        "The model is identified separately from the quantity required for your roof.",
+        "Il modello è identificato separatamente dalla quantità richiesta per il tetto."
+      ],
+      [
+        "Reviewed with the project",
+        "Verificato con il progetto",
+        "Confirm the mounting design, electrical arrangement and supplied version before selecting the part.",
+        "Conferma progetto di montaggio, schema elettrico e versione fornita prima di scegliere il componente."
+      ],
+      [
+        "Traceable documentation",
+        "Documentazione rintracciabile",
+        "Original references are linked below for your installer and sourcing discussion.",
+        "I riferimenti originali sono collegati sotto per la verifica con installatore e fornitore."
+      ]
+    ],
+    "note": {
+      "en": "Confirm cable fit and rail interface. Routing must avoid sharp edges and unsupported cable loops. Manufacturer pack: 100; local requests count individual clips, supply packaging to confirm.",
+      "it": "Conferma compatibilità con cavi e profilo. Il percorso deve evitare spigoli e anse non sostenute. Confezione produttore: 100; la richiesta locale conta singole clip, confezione da confermare."
+    },
+    "application": "stock-mounting.webp",
+    "fit": {
+      "en": "The detail that completes the list.",
+      "it": "Il dettaglio che completa la lista."
+    },
+    "fitText": {
+      "en": "Request the required quantity after the project has been reviewed. Price, availability and supply packaging require confirmation.",
+      "it": "Richiedi la quantità necessaria dopo la verifica del progetto. Prezzo, disponibilità e confezione di fornitura sono da confermare."
+    },
+    "manufacturer": "https://catalogue.k2-systems.com/en/external-cable-clip-omega-d-for-solar-cables/1005394",
+    "datasheet": "https://catalogue.k2-systems.com/en/external-cable-clip-omega-d-for-solar-cables/1005394",
+    "market": "https://catalogue.k2-systems.com/en/external-cable-clip-omega-d-for-solar-cables/1005394",
+    "imageSource": "https://catalogue.k2-systems.com/en/external-cable-clip-omega-d-for-solar-cables/1005394",
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "imageCaption": {
+      "en": "Product reference image · supply packaging to confirm",
+      "it": "Immagine di riferimento · confezione di fornitura da confermare"
+    }
+  },
+  {
+    "id": "fronius-meter-ts100",
+    "brand": "Fronius",
+    "name": "Smart Meter TS 100A-1",
+    "model": "Smart Meter TS 100A-1",
+    "category": "monitoring",
+    "image": "fronius-meter-single.webp",
+    "description": {
+      "en": "A single-phase bidirectional meter reference for compatible Fronius systems.",
+      "it": "Un riferimento di contatore bidirezionale monofase per sistemi Fronius compatibili."
+    },
+    "metrics": [
+      [
+        "1 phase",
+        "Supply reference",
+        "Riferimento fornitura"
+      ],
+      [
+        "100 A",
+        "Maximum current rating",
+        "Corrente nominale massima"
+      ],
+      [
+        "RS485",
+        "Data interface",
+        "Interfaccia dati"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "Smart Meter TS 100A-1"
+      ],
+      [
+        "Supply",
+        "Fornitura",
+        "Single phase / Monofase"
+      ],
+      [
+        "Current rating",
+        "Corrente nominale",
+        "100 A"
+      ],
+      [
+        "Communication",
+        "Comunicazione",
+        "Modbus RTU / RS485"
+      ],
+      [
+        "Mounting",
+        "Montaggio",
+        "DIN · indoor / interno"
+      ]
+    ],
+    "features": [
+      [
+        "A specific reference",
+        "Un riferimento preciso",
+        "The model is identified separately from the quantity required for your roof.",
+        "Il modello è identificato separatamente dalla quantità richiesta per il tetto."
+      ],
+      [
+        "Reviewed with the project",
+        "Verificato con il progetto",
+        "Confirm the mounting design, electrical arrangement and supplied version before selecting the part.",
+        "Conferma progetto di montaggio, schema elettrico e versione fornita prima di scegliere il componente."
+      ],
+      [
+        "Traceable documentation",
+        "Documentazione rintracciabile",
+        "Original references are linked below for your installer and sourcing discussion.",
+        "I riferimenti originali sono collegati sotto per la verifica con installatore e fornitore."
+      ]
+    ],
+    "note": {
+      "en": "Optional consumption metering for a confirmed single-phase supply. Use the TS 100A-1 documentation, not the three-phase TS 65A-3 sheet. A suitable communication cable and correctly configured bus termination are needed; the meter includes its termination facility. Meter placement and protection are project-specific.",
+      "it": "Misura opzionale dei consumi per una fornitura monofase confermata. Usa la documentazione TS 100A-1, non quella trifase TS 65A-3. Servono cavo dati adatto e terminazione del bus configurata correttamente; il contatore integra la funzione di terminazione. Posizione e protezione sono da definire nel progetto."
+    },
+    "application": "stock-inspection.webp",
+    "fit": {
+      "en": "The detail that completes the list.",
+      "it": "Il dettaglio che completa la lista."
+    },
+    "fitText": {
+      "en": "Request the required quantity after the project has been reviewed. Price, availability and supply packaging require confirmation.",
+      "it": "Richiedi la quantità necessaria dopo la verifica del progetto. Prezzo, disponibilità e confezione di fornitura sono da confermare."
+    },
+    "manufacturer": "https://manuals.fronius.com/html/4204260350/en-US.html",
+    "datasheet": "https://manuals.fronius.com/html/4204260350/en-US.html",
+    "market": "https://www.greeneconomy.it/it/accessori/457-fronius-smart-meter-ts-100a-1.html",
+    "imageSource": "https://www.greeneconomy.it/it/accessori/457-fronius-smart-meter-ts-100a-1.html",
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "imageCaption": {
+      "en": "Product reference image · supply packaging to confirm",
+      "it": "Immagine di riferimento · confezione di fornitura da confermare"
+    }
+  },
+  {
+    "id": "fronius-spd-gen24",
+    "brand": "Fronius",
+    "name": "DC SPD Type 1+2 · GEN24",
+    "model": "4,240,313,CK",
+    "category": "cables",
+    "image": "fronius-spd-gen24.webp",
+    "description": {
+      "en": "A manufacturer-listed DC surge protection retrofit accessory for Fronius GEN24 inverters.",
+      "it": "Un accessorio di protezione da sovratensioni DC previsto dal produttore per inverter Fronius GEN24."
+    },
+    "metrics": [
+      [
+        "Type 1+2",
+        "SPD category",
+        "Categoria SPD"
+      ],
+      [
+        "GEN24",
+        "Inverter family",
+        "Famiglia inverter"
+      ],
+      [
+        "Retrofit",
+        "Accessory type",
+        "Tipo accessorio"
+      ]
+    ],
+    "specs": [
+      [
+        "Model / reference",
+        "Modello / codice",
+        "4,240,313,CK"
+      ],
+      [
+        "Reference",
+        "Codice",
+        "4,240,313,CK"
+      ],
+      [
+        "Category",
+        "Categoria",
+        "DC SPD Type 1+2"
+      ],
+      [
+        "Inverter family",
+        "Famiglia inverter",
+        "Fronius Primo / Symo GEN24"
+      ]
+    ],
+    "features": [
+      [
+        "A specific reference",
+        "Un riferimento preciso",
+        "The model is identified separately from the quantity required for your roof.",
+        "Il modello è identificato separatamente dalla quantità richiesta per il tetto."
+      ],
+      [
+        "Reviewed with the project",
+        "Verificato con il progetto",
+        "Confirm the mounting design, electrical arrangement and supplied version before selecting the part.",
+        "Conferma progetto di montaggio, schema elettrico e versione fornita prima di scegliere il componente."
+      ],
+      [
+        "Traceable documentation",
+        "Documentazione rintracciabile",
+        "Original references are linked below for your installer and sourcing discussion.",
+        "I riferimenti originali sono collegati sotto per la verifica con installatore e fornitore."
+      ]
+    ],
+    "note": {
+      "en": "Check whether this option is already fitted to the delivered inverter. Add the retrofit only where specified. It does not replace the assessment of remote array protection, AC surge protection, lightning protection or earthing. Installation and equipment revision must be confirmed by the installer.",
+      "it": "Verifica se l’opzione è già montata sull’inverter fornito. Aggiungi il retrofit solo dove previsto. Non sostituisce la valutazione di protezioni remote del campo, SPD AC, protezione dai fulmini o messa a terra. Installazione e revisione devono essere confermate dall’installatore."
+    },
+    "application": "stock-inspection.webp",
+    "fit": {
+      "en": "The detail that completes the list.",
+      "it": "Il dettaglio che completa la lista."
+    },
+    "fitText": {
+      "en": "Request the required quantity after the project has been reviewed. Price, availability and supply packaging require confirmation.",
+      "it": "Richiedi la quantità necessaria dopo la verifica del progetto. Prezzo, disponibilità e confezione di fornitura sono da confermare."
+    },
+    "manufacturer": "https://shop.fronius.com/de_DE/dc-4-240-313-ck/",
+    "datasheet": "https://shop.fronius.com/de_DE/dc-4-240-313-ck/",
+    "market": "https://shop.fronius.com/de_DE/dc-4-240-313-ck/",
+    "imageSource": "https://shop.fronius.com/de_DE/dc-4-240-313-ck/",
+    "unit": "piece",
+    "addedOn": "2026-12-13",
+    "imageCaption": {
+      "en": "Product reference image · supply packaging to confirm",
+      "it": "Immagine di riferimento · confezione di fornitura da confermare"
+    }
+  }
+]

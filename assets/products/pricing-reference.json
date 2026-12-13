@@ -1,0 +1,505 @@
+[
+  {
+    "id": "trina-vertex-s-plus-450",
+    "seller": "Punto Energia Shop",
+    "url": "https://www.puntoenergiashop.it/it/trinasolar/pannello-solare-fotovoltaico-450w-monocristallino-trinasolar-vertex-s.html",
+    "original_amount": "78.57",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 7857,
+    "notes": {
+      "en": "Indexed quotation; single 450 W module. Source: EUR 78.57 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Quotazione indicizzata; modulo singolo da 450 W. Fonte: EUR 78.57 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "jinko-tiger-neo-440",
+    "seller": "Ryan Energia",
+    "url": "https://ryanenergia.it/prodotto/kit-3kwp-pannello-solare-jinko-tiger-pro-440wp-monocristallino-jkm440m-6tl4-half-cell-top-di-gamma/",
+    "original_amount": "649.09",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "7",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 9273,
+    "notes": {
+      "en": "Equivalent per module from a seven-module kit; seller lists the kit as unavailable. Not a verified single-module offer. Source: EUR 649.09 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Equivalente per modulo da kit di sette moduli; kit non disponibile presso il venditore. Non è un’offerta verificata per modulo singolo. Fonte: EUR 649.09 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "ja-solar-450",
+    "seller": "Infinity Power Italia",
+    "url": "https://www.infinitypoweritalia.it/ja-solar-jam54d41-450-lb?page=4",
+    "original_amount": "94.00",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 9400,
+    "notes": {
+      "en": "JAM54D41-450/LB full black; single module. Source: EUR 94.00 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "JAM54D41-450/LB full black; modulo singolo. Fonte: EUR 94.00 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "longi-435",
+    "seller": "DINI Energy",
+    "url": "https://dinienergy.com/it-it/prodotti/pannello-fotovoltaico-longi-lr5-54hth-435m",
+    "original_amount": "50.99",
+    "original_basis": "gross",
+    "source_vat_percent": "22",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 4180,
+    "notes": {
+      "en": "Single LR5-54HTH-435M module. Source: EUR 50.99 including 22% VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Modulo singolo LR5-54HTH-435M. Fonte: EUR 50.99 IVA 22% inclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "goodwe-et-g2-10kw",
+    "seller": "DINI Energy",
+    "url": "https://dinienergy.com/it-it/prodotti/inverter-ibrido-goodwe-gw10k-et-20",
+    "original_amount": "954.99",
+    "original_basis": "gross",
+    "source_vat_percent": "22",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 78278,
+    "notes": {
+      "en": "GW10K-ET-20; options and accessories to confirm. Source: EUR 954.99 including 22% VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "GW10K-ET-20; opzioni e accessori da confermare. Fonte: EUR 954.99 IVA 22% inclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "sungrow-sh10rt",
+    "seller": "Solar Energy Point",
+    "url": "https://www.solarenergypoint.it/shop/impianti_fotovoltaici/stand_alone/impianti_fotovoltaici/sungrow-sh10rt-inverter-trifase-ibrido-2-mppt-10kw?limit=100&order=DESC&sort=p.model",
+    "original_amount": "914.25",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 91425,
+    "notes": {
+      "en": "Indexed SH10RT quotation; not the SH10RT-20 revision. Source: EUR 914.25 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Quotazione indicizzata SH10RT; non la revisione SH10RT-20. Fonte: EUR 914.25 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "fronius-primo-6",
+    "seller": "Tecno Logistica",
+    "url": "https://tecno-logistica.it/negozio/it/monofase-3-10-kw/510-988-fronius-primo-gen24-60-plus.html",
+    "original_amount": "2079.00",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 207900,
+    "notes": {
+      "en": "Primo GEN24 6.0 Plus original series, not SC. Source: EUR 2079.00 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Primo GEN24 6.0 Plus serie originale, non SC. Fonte: EUR 2079.00 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "sma-tripower-8",
+    "seller": "Solar Energy Point",
+    "url": "https://www.solarenergypoint.it/shop/risparmio_energetico/scaldacqua_pompa_calore/impianti_fotovoltaici/sma-sunny-tripower-8.0-smart-energy-inverter-trifase-ibrido-8000w?limit=75&order=DESC",
+    "original_amount": "1918.80",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 191880,
+    "notes": {
+      "en": "Sunny Tripower 8.0 Smart Energy hybrid. Source: EUR 1918.80 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Sunny Tripower 8.0 Smart Energy ibrido. Fonte: EUR 1918.80 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "byd-hvs-7-7",
+    "seller": "Green Economy",
+    "url": "https://www.greeneconomy.it/it/sistemi-di-accumulo/226-byd-b-box-premium-hvs-7-7.html",
+    "original_amount": "3022.63",
+    "original_basis": "gross",
+    "source_vat_percent": "10",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 274785,
+    "notes": {
+      "en": "Complete HVS 7.7: BCU plus three modules. BCU generation to confirm. Source: EUR 3022.63 including 10% VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "HVS 7.7 completo: BCU e tre moduli. Generazione BCU da confermare. Fonte: EUR 3022.63 IVA 10% inclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "huawei-luna2000-7-s1",
+    "seller": "Energiguru",
+    "url": "https://energiguru.com/sistema-di-accumulo-fotovoltaico-7kwh-bms-1-modulo-batteria-huawei-luna2000-7-s1/",
+    "original_amount": "2830.00",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 283000,
+    "notes": {
+      "en": "Complete 7 kWh system: LUNA2000-10KW-C1 plus one 7-E1 module. Source: EUR 2830.00 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Sistema completo da 7 kWh: LUNA2000-10KW-C1 e un modulo 7-E1. Fonte: EUR 2830.00 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "byd-hvs-10-2",
+    "seller": "Green Economy",
+    "url": "https://www.greeneconomy.it/it/sistemi-di-accumulo/227-byd-b-box-premium-hvs-10-2.html",
+    "original_amount": "3869.08",
+    "original_basis": "gross",
+    "source_vat_percent": "10",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 351735,
+    "notes": {
+      "en": "Complete HVS 10.2: BCU plus four modules. BCU generation to confirm. Source: EUR 3869.08 including 10% VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "HVS 10.2 completo: BCU e quattro moduli. Generazione BCU da confermare. Fonte: EUR 3869.08 IVA 10% inclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "pylontech-us5000",
+    "seller": "Io Risparmio Energia",
+    "url": "https://www.iorisparmioenergia.com/it/batteria-litio-ferro-fosfato-lifepo4-pylontech-48-kwh-48v-us5000.html",
+    "original_amount": "1145.70",
+    "original_basis": "gross",
+    "source_vat_percent": "10",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 104155,
+    "notes": {
+      "en": "US5000 module; rack and inverter not included. Source: EUR 1145.70 including 10% VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Modulo US5000; rack e inverter non inclusi. Fonte: EUR 1145.70 IVA 10% inclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "k2-singlerail-36",
+    "seller": "Green Economy",
+    "url": "https://www.greeneconomy.it/it/strutture/1497-k2-systems-rk2-singlerail-36-4-80.html",
+    "original_amount": "35.39",
+    "original_basis": "gross",
+    "source_vat_percent": "10",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 3217,
+    "notes": {
+      "en": "2004393; one 4.80 m rail. Oversize freight to confirm. Source: EUR 35.39 including 10% VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "2004393; una guida da 4,80 m. Trasporto fuori misura da confermare. Fonte: EUR 35.39 IVA 10% inclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "k2-singlehook-3s",
+    "seller": "Green Economy",
+    "url": "https://www.greeneconomy.it/it/strutture/1539-k2-systems-singlehook-3s.html",
+    "original_amount": "9.24",
+    "original_basis": "gross",
+    "source_vat_percent": "10",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 840,
+    "notes": {
+      "en": "2003215; one roof hook. Source: EUR 9.24 including 10% VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "2003215; un gancio per tetto. Fonte: EUR 9.24 IVA 10% inclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "k2-clamp-mc",
+    "seller": "Solarvie",
+    "url": "https://www.solarvie.de/products/k2-systems-mc-set-clamp-25-40-k2-universal-modulmittelklemme",
+    "original_amount": "1.64",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "EU",
+    "checked_on": "2026-12-13",
+    "net_cents": 164,
+    "notes": {
+      "en": "Indexed EU quotation for silver 2004146. Minimum quantity/handling surcharges may apply; excluded here. Source: EUR 1.64 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Quotazione UE indicizzata per 2004146 argento. Possibili quantità minime e supplementi di gestione, esclusi qui. Fonte: EUR 1.64 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "k2-clamp-ec",
+    "seller": "Solarvie",
+    "url": "https://www.solarvie.at/it-it/products/k2-systems-ec-set-clamp-25-40-endklemme-silber",
+    "original_amount": "1.64",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "EU",
+    "checked_on": "2026-12-13",
+    "net_cents": 164,
+    "notes": {
+      "en": "Indexed EU quotation for silver 2004543. Minimum quantity/handling surcharges may apply; excluded here. Source: EUR 1.64 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Quotazione UE indicizzata per 2004543 argento. Possibili quantità minime e supplementi di gestione, esclusi qui. Fonte: EUR 1.64 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "lapp-solar-6mm-100m",
+    "seller": "EEP / EE Parts",
+    "url": "https://eeparts.de/lapp-h1z2z2-k-1x6mm-schwarz-1023760-100.html",
+    "original_amount": "121.55",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "EU",
+    "checked_on": "2026-12-13",
+    "net_cents": 12155,
+    "notes": {
+      "en": "Indexed German quotation; black 1023760, 100 m roll. Live price not reconfirmed. Source: EUR 121.55 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Quotazione tedesca indicizzata; nero 1023760, bobina 100 m. Prezzo corrente non riconfermato. Fonte: EUR 121.55 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "phoenix-val-ms-1000dc",
+    "seller": "RS Italia",
+    "url": "https://it.rs-online.com/web/c/passivi/protezione-da-sovratensioni/soppressori-di-sovratensioni/?pn=28",
+    "original_amount": "217.90",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 21790,
+    "notes": {
+      "en": "Indexed category quotation for 2800628 / RS 241-6057, currently unavailable. Not the alternative shown on the discontinued product page. Source: EUR 217.90 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Quotazione indicizzata di categoria per 2800628 / RS 241-6057, non disponibile. Non è il prodotto alternativo della pagina fuori produzione. Fonte: EUR 217.90 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "staubli-evo2-pair",
+    "seller": "Io Risparmio Energia",
+    "url": "https://www.iorisparmioenergia.com/it/coppia-di-connettori-staubli-mc4-evo-2-per-fotovoltaico-1500v-per-cavo-4-6mmq.html",
+    "original_amount": "14.00",
+    "original_basis": "gross",
+    "source_vat_percent": "10",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 1273,
+    "notes": {
+      "en": "One MC4-Evo 2 male/female pair for 4–6 mm² cable, OD 4.7–6.4 mm; individual manufacturer part numbers to confirm. Source: EUR 14.00 including 10% VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Una coppia maschio/femmina MC4-Evo 2 per cavo 4–6 mm², diametro 4,7–6,4 mm; codici individuali da confermare. Fonte: EUR 14.00 IVA 10% inclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "lapp-red-6mm",
+    "seller": "Alles mit Stecker",
+    "url": "https://www.alles-mit-stecker.de/Installationsmaterial/Steckverbindungen/Kontakteinsatz-fuer-Rechtecksteckverbinder/Lapp-Kabel-Steckverbinder-H1Z2Z2-K-1X6-RD-1023775::1050160.html",
+    "original_amount": "1490.45",
+    "original_basis": "gross",
+    "source_vat_percent": "19",
+    "units_per_offer": "10",
+    "region": "EU",
+    "checked_on": "2026-12-13",
+    "net_cents": 12525,
+    "notes": {
+      "en": "100 m equivalent from a 1000 m lot of red 1023775; not a verified 100 m roll offer. Source: EUR 1490.45 including 19% VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Equivalente di 100 m ricavato da lotto di 1000 m del rosso 1023775; non è un’offerta verificata per bobina da 100 m. Fonte: EUR 1490.45 IVA 19% inclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "huawei-smart-dongle-wlan-fe",
+    "seller": "Litio Store",
+    "url": "https://litio.store/collections/all/products/dongle-wi-fi-lan-huawei-smart-dongle-wlan-fe-sdonglea-05",
+    "original_amount": "80.64",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 8064,
+    "notes": {
+      "en": "SDongleA-05; inverter compatibility to confirm. Source: EUR 80.64 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "SDongleA-05; compatibilità inverter da confermare. Fonte: EUR 80.64 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "fronius-meter-ts65",
+    "seller": "Green Economy",
+    "url": "https://www.greeneconomy.it/it/accessori/458-fronius-smart-meter-ts-65a-3.html",
+    "original_amount": "206.50",
+    "original_basis": "gross",
+    "source_vat_percent": "10",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 18773,
+    "notes": {
+      "en": "Smart Meter TS 65A-3; one three-phase meter. Source: EUR 206.50 including 10% VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Smart Meter TS 65A-3; un contatore trifase. Fonte: EUR 206.50 IVA 10% inclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "sungrow-winet-s2",
+    "seller": "Solar Energy Point",
+    "url": "https://www.solarenergypoint.it/shop/impianti_fotovoltaici/stand_alone/batterie_solari/impianti_fotovoltaici/sungrow-winet-s2-sistema-di-monitoraggio-fotovoltaico-inverter-sungrow?limit=100&order=ASC&sort=p.model",
+    "original_amount": "75.25",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 7525,
+    "notes": {
+      "en": "Indexed WiNet-S2 quotation; hardware revision and firmware compatibility to confirm. Source: EUR 75.25 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Quotazione indicizzata WiNet-S2; revisione hardware e compatibilità firmware da confermare. Fonte: EUR 75.25 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "sma-home-manager",
+    "seller": "Solar Energy Point",
+    "url": "https://www.solarenergypoint.it/shop/impianti_fotovoltaici/impianti_fotovoltaici/sma-home-manager-2.0-contatore-di-energia-smart?limit=75&order=DESC&sort=pd.name",
+    "original_amount": "543.30",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "net_cents": 54330,
+    "notes": {
+      "en": "Sunny Home Manager 2.0 HM-20. Source: EUR 543.30 excluding VAT. Shipping excluded. Market reference only; final quotation subject to confirmation.",
+      "it": "Sunny Home Manager 2.0 HM-20. Fonte: EUR 543.30 IVA esclusa. Spedizione esclusa. Solo riferimento di mercato; preventivo finale da confermare."
+    }
+  },
+  {
+    "id": "k2-railconnector-36-50",
+    "seller": "Solarvie",
+    "url": "https://www.solarvie.at/products/k2-systems-schienenverbinder-singlerail-36-50-silber",
+    "original_amount": "4.37",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "EU",
+    "checked_on": "2026-12-13",
+    "verification": "indexed",
+    "net_cents": 437,
+    "notes": {
+      "en": "2003605. Indexed Austrian quotation, per connector. Current live price was not reconfirmed. Minimum quantities, handling and delivery charges may apply and are excluded. Source quotation: EUR 4.37 excluding VAT. Indicative reference only; VAT and shipping are excluded from the local price. Final quotation and availability to confirm.",
+      "it": "2003605. Quotazione austriaca indicizzata, per giunto. Prezzo corrente non riconfermato. Possibili quantità minime, gestione e consegna, escluse qui. Quotazione fonte: EUR 4.37 IVA esclusa. Solo riferimento indicativo; IVA e spedizione escluse dal prezzo locale. Preventivo finale e disponibilità da confermare."
+    }
+  },
+  {
+    "id": "k2-endcap-36",
+    "seller": "Green Economy",
+    "url": "https://www.greeneconomy.it/it/strutture/1675-k2-systems-end-cap-rk2cr36-singlerail.html",
+    "original_amount": "4.55",
+    "original_basis": "gross",
+    "source_vat_percent": "10",
+    "units_per_offer": "10",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "verification": "live-page",
+    "net_cents": 41,
+    "notes": {
+      "en": "1004767. Source describes a 10-piece pack at EUR 4.55 including 10% VAT. The displayed per-piece net equivalent is rounded to cents; pack quotation and split-pack supply require confirmation. Source quotation: EUR 4.55 including 10% VAT. Indicative reference only; VAT and shipping are excluded from the local price. Final quotation and availability to confirm.",
+      "it": "1004767. La fonte descrive una confezione da 10 pezzi a EUR 4.55 IVA 10% inclusa. L’equivalente netto per pezzo è arrotondato ai centesimi; preventivo della confezione e fornitura sfusa da confermare. Quotazione fonte: EUR 4.55 IVA 10% inclusa. Solo riferimento indicativo; IVA e spedizione escluse dal prezzo locale. Preventivo finale e disponibilità da confermare."
+    }
+  },
+  {
+    "id": "k2-wood-screw-100",
+    "seller": "Green Economy",
+    "url": "https://www.greeneconomy.it/it/strutture/1451-k2-systems-sc-tc-8x100.html",
+    "original_amount": "28.28",
+    "original_basis": "gross",
+    "source_vat_percent": "10",
+    "units_per_offer": "50",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "verification": "live-page",
+    "net_cents": 51,
+    "notes": {
+      "en": "2004112. Pack-based equivalent from the stated 50-piece pack at EUR 28.28 including 10% VAT, rounded to cents per screw. The storefront also sets minimum order quantity 50; confirm the seller’s pack/order unit before sourcing. Seller lists unavailable. Source quotation: EUR 28.28 including 10% VAT. Indicative reference only; VAT and shipping are excluded from the local price. Final quotation and availability to confirm.",
+      "it": "2004112. Equivalente dalla confezione dichiarata di 50 pezzi a EUR 28.28 IVA 10% inclusa, arrotondato per vite. Il sito imposta anche quantità minima 50: confermare unità di ordine/confezione prima dell’acquisto. Non disponibile presso il venditore. Quotazione fonte: EUR 28.28 IVA 10% inclusa. Solo riferimento indicativo; IVA e spedizione escluse dal prezzo locale. Preventivo finale e disponibilità da confermare."
+    }
+  },
+  {
+    "id": "k2-terragrif-ql",
+    "seller": "Solarvie",
+    "url": "https://www.solarvie.at/products/k2-systems-terragrif-ql-clip-potentialausgleich-alle-k2-systeme-verwendung-an-mittelklemme",
+    "original_amount": "1.37",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "EU",
+    "checked_on": "2026-12-13",
+    "verification": "indexed",
+    "net_cents": 137,
+    "notes": {
+      "en": "2004231. Indexed Austrian quotation, per contact. Current live price was not reconfirmed. Minimum quantities, handling and delivery charges may apply and are excluded. Source quotation: EUR 1.37 excluding VAT. Indicative reference only; VAT and shipping are excluded from the local price. Final quotation and availability to confirm.",
+      "it": "2004231. Quotazione austriaca indicizzata, per contatto. Prezzo corrente non riconfermato. Possibili quantità minime, gestione e consegna, escluse qui. Quotazione fonte: EUR 1.37 IVA esclusa. Solo riferimento indicativo; IVA e spedizione escluse dal prezzo locale. Preventivo finale e disponibilità da confermare."
+    }
+  },
+  {
+    "id": "k2-omega-clip",
+    "seller": "Solarvie",
+    "url": "https://www.solarvie.at/products/k2-systems-omega-kabel-clip",
+    "original_amount": "0.15",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "EU",
+    "checked_on": "2026-12-13",
+    "verification": "indexed",
+    "net_cents": 15,
+    "notes": {
+      "en": "1005394. Indexed Austrian quotation, per clip. Current live price was not reconfirmed. Minimum quantities, handling and delivery charges may apply and are excluded. Source quotation: EUR 0.15 excluding VAT. Indicative reference only; VAT and shipping are excluded from the local price. Final quotation and availability to confirm.",
+      "it": "1005394. Quotazione austriaca indicizzata, per clip. Prezzo corrente non riconfermato. Possibili quantità minime, gestione e consegna, escluse qui. Quotazione fonte: EUR 0.15 IVA esclusa. Solo riferimento indicativo; IVA e spedizione escluse dal prezzo locale. Preventivo finale e disponibilità da confermare."
+    }
+  },
+  {
+    "id": "fronius-meter-ts100",
+    "seller": "Green Economy",
+    "url": "https://www.greeneconomy.it/it/accessori/457-fronius-smart-meter-ts-100a-1.html",
+    "original_amount": "84.51",
+    "original_basis": "gross",
+    "source_vat_percent": "10",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "verification": "live-page",
+    "net_cents": 7683,
+    "notes": {
+      "en": "Smart Meter TS 100A-1; one single-phase meter. Source page gross quotation checked directly; data cable and installation are excluded. Source quotation: EUR 84.51 including 10% VAT. Indicative reference only; VAT and shipping are excluded from the local price. Final quotation and availability to confirm.",
+      "it": "Smart Meter TS 100A-1; un contatore monofase. Quotazione lorda verificata sulla pagina; cavo dati e installazione esclusi. Quotazione fonte: EUR 84.51 IVA 10% inclusa. Solo riferimento indicativo; IVA e spedizione escluse dal prezzo locale. Preventivo finale e disponibilità da confermare."
+    }
+  },
+  {
+    "id": "fronius-spd-gen24",
+    "seller": "Senetic Italia",
+    "url": "https://www.senetic.it/product/4240313CK",
+    "original_amount": "204.12",
+    "original_basis": "net",
+    "source_vat_percent": "0",
+    "units_per_offer": "1",
+    "region": "IT",
+    "checked_on": "2026-12-13",
+    "verification": "live-page",
+    "net_cents": 20412,
+    "notes": {
+      "en": "4,240,313,CK. Direct source page states net EUR 204.12 and gross EUR 249.03. Earlier search-index sale prices differ; the current page net price is used. Installation is excluded. Source quotation: EUR 204.12 excluding VAT. Indicative reference only; VAT and shipping are excluded from the local price. Final quotation and availability to confirm.",
+      "it": "4,240,313,CK. La pagina fonte indica EUR 204.12 netti e EUR 249.03 lordi. Le offerte precedenti nell’indice di ricerca differiscono; si usa il netto della pagina corrente. Installazione esclusa. Quotazione fonte: EUR 204.12 IVA esclusa. Solo riferimento indicativo; IVA e spedizione escluse dal prezzo locale. Preventivo finale e disponibilità da confermare."
+    }
+  }
+]

@@ -1,0 +1,354 @@
+{
+  "id": "residential-pitched-roof-kit",
+  "checked_on": "2026-12-13",
+  "groups": [
+    {
+      "id": "generation",
+      "name": {
+        "en": "Generation & conversion",
+        "it": "Produzione e conversione"
+      },
+      "items": [
+        {
+          "product": "trina-vertex-s-plus-450",
+          "name": {
+            "en": "Trina Solar 450 W modules",
+            "it": "Moduli Trina Solar 450 W"
+          },
+          "kind": "core",
+          "quantity": 14,
+          "detail": {
+            "en": "Final string layout to confirm.",
+            "it": "Layout finale delle stringhe da confermare."
+          }
+        },
+        {
+          "product": "fronius-primo-6",
+          "name": {
+            "en": "Fronius Primo GEN24 6.0 Plus",
+            "it": "Fronius Primo GEN24 6.0 Plus"
+          },
+          "kind": "core",
+          "quantity": 1,
+          "detail": {
+            "en": "Single-phase reference; connection approval to confirm.",
+            "it": "Riferimento monofase; connessione da confermare."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mounting",
+      "name": {
+        "en": "Roof mounting & cable support",
+        "it": "Montaggio sul tetto e supporto cavi"
+      },
+      "items": [
+        {
+          "product": "k2-singlehook-3s",
+          "name": {
+            "en": "Roof hooks",
+            "it": "Ganci per tetto"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "Select against tile profile, roof structure and loads.",
+            "it": "Da scegliere secondo tegole, struttura e carichi."
+          }
+        },
+        {
+          "product": "k2-singlerail-36",
+          "name": {
+            "en": "SingleRail 36 · 4.80 m rails",
+            "it": "Guide SingleRail 36 · 4,80 m"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "Rail lengths and spans follow the roof design.",
+            "it": "Lunghezze e interassi seguono il progetto del tetto."
+          }
+        },
+        {
+          "product": "k2-railconnector-36-50",
+          "name": {
+            "en": "Rail connectors",
+            "it": "Giunti per guide"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "2003605; only at approved rail joints.",
+            "it": "2003605; solo nei giunti previsti dal progetto."
+          }
+        },
+        {
+          "product": "k2-clamp-mc",
+          "name": {
+            "en": "Module middle clamps",
+            "it": "Morsetti centrali"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "Clamp count follows the actual row arrangement.",
+            "it": "Quantità secondo la disposizione effettiva delle file."
+          }
+        },
+        {
+          "product": "k2-clamp-ec",
+          "name": {
+            "en": "Module end clamps",
+            "it": "Morsetti terminali"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "Match module frame thickness and clamp zones.",
+            "it": "Da abbinare a spessore cornice e zone di serraggio."
+          }
+        },
+        {
+          "product": "k2-wood-screw-100",
+          "name": {
+            "en": "Timber fixing screws · 8 × 100 mm reference",
+            "it": "Viti per legno · riferimento 8 × 100 mm"
+          },
+          "kind": "conditional",
+          "quantity": null,
+          "detail": {
+            "en": "For suitable timber only; other roof structures need different anchors.",
+            "it": "Solo per legno idoneo; altre strutture richiedono ancoraggi diversi."
+          }
+        },
+        {
+          "product": "k2-endcap-36",
+          "name": {
+            "en": "Rail end caps",
+            "it": "Tappi terminali delle guide"
+          },
+          "kind": "optional",
+          "quantity": null,
+          "detail": {
+            "en": "Finishing accessory; count exposed rail ends.",
+            "it": "Accessorio di finitura; conteggiare le estremità esposte."
+          }
+        },
+        {
+          "product": "k2-terragrif-ql",
+          "name": {
+            "en": "Module bonding contacts",
+            "it": "Contatti equipotenziali dei moduli"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "Confirm module/clamp approval; does not replace the PE conductor.",
+            "it": "Verificare approvazione modulo/morsetto; non sostituisce il conduttore PE."
+          }
+        },
+        {
+          "product": "k2-omega-clip",
+          "name": {
+            "en": "Solar cable support clips",
+            "it": "Clip di supporto per cavi FV"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "Set quantities after routing has been designed.",
+            "it": "Quantità da definire dopo il percorso cavi."
+          }
+        },
+        {
+          "product": null,
+          "name": {
+            "en": "Roof sealing / flashing accessories",
+            "it": "Accessori di tenuta / scossaline"
+          },
+          "kind": "conditional",
+          "quantity": null,
+          "detail": {
+            "en": "Select for the tile profile and hook assembly where required.",
+            "it": "Da scegliere per tegole e ganci dove necessari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "electrical",
+      "name": {
+        "en": "Cables, earthing & protection",
+        "it": "Cavi, messa a terra e protezioni"
+      },
+      "items": [
+        {
+          "product": "lapp-solar-6mm-100m",
+          "name": {
+            "en": "Black PV cable · 6 mm² reference",
+            "it": "Cavo FV nero · riferimento 6 mm²"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "100 m roll sales unit; actual length and section require design.",
+            "it": "Unità di vendita: bobina 100 m; lunghezza e sezione da progettare."
+          }
+        },
+        {
+          "product": "lapp-red-6mm",
+          "name": {
+            "en": "Red PV cable · 6 mm² reference",
+            "it": "Cavo FV rosso · riferimento 6 mm²"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "100 m roll sales unit; size the route rather than assume one roll.",
+            "it": "Unità di vendita: bobina 100 m; dimensionare il percorso senza presumere una bobina."
+          }
+        },
+        {
+          "product": "staubli-evo2-pair",
+          "name": {
+            "en": "PV connector pairs · match the supplied module",
+            "it": "Coppie di connettori FV · da abbinare al modulo"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "Stäubli is only an option for an approved matching module connector. If the module has TS4/TS4 Plus, request the matching manufacturer connector instead. No cross-mating.",
+            "it": "Stäubli è solo un’opzione per connettori modulo approvati e corrispondenti. Per TS4/TS4 Plus richiedere il connettore dello stesso produttore. Nessun accoppiamento misto."
+          }
+        },
+        {
+          "product": "fronius-spd-gen24",
+          "name": {
+            "en": "GEN24 DC surge protection retrofit",
+            "it": "Protezione da sovratensioni DC GEN24"
+          },
+          "kind": "conditional",
+          "quantity": null,
+          "detail": {
+            "en": "Manufacturer-listed 4,240,313,CK option; check whether already installed. Any additional array-side protection remains project-specific.",
+            "it": "Opzione 4,240,313,CK prevista dal produttore; verificare se già installata. Eventuali altre protezioni del campo restano da definire nel progetto."
+          }
+        },
+        {
+          "product": null,
+          "name": {
+            "en": "AC connection cable & terminations",
+            "it": "Cavo di collegamento AC e terminali"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "Length, conductor size, insulation and terminals are project-specific.",
+            "it": "Lunghezza, sezione, isolamento e terminali sono specifici del progetto."
+          }
+        },
+        {
+          "product": null,
+          "name": {
+            "en": "AC protection / distribution assembly",
+            "it": "Quadro di protezione / distribuzione AC"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "Specify enclosure, circuit protection, isolation, AC surge protection and any required RCD with the electrical design.",
+            "it": "Definire involucro, protezione del circuito, sezionamento, SPD AC ed eventuale differenziale con il progetto elettrico."
+          }
+        },
+        {
+          "product": null,
+          "name": {
+            "en": "PE / equipotential conductor and connection kit",
+            "it": "Conduttore PE / equipotenziale e accessori"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "Includes selected earth connections, lugs and bonding links; conductor section to confirm.",
+            "it": "Comprende collegamenti a terra, capicorda e ponti selezionati; sezione del conduttore da confermare."
+          }
+        },
+        {
+          "product": null,
+          "name": {
+            "en": "Conduits, cable glands & route accessories",
+            "it": "Tubi, pressacavi e accessori di percorso"
+          },
+          "kind": "project",
+          "quantity": null,
+          "detail": {
+            "en": "Specify outdoor exposure, mechanical protection and roof/wall penetrations.",
+            "it": "Definire esposizione esterna, protezione meccanica e attraversamenti di tetti/pareti."
+          }
+        },
+        {
+          "product": null,
+          "name": {
+            "en": "Additional DC isolation",
+            "it": "Sezionamento DC aggiuntivo"
+          },
+          "kind": "conditional",
+          "quantity": null,
+          "detail": {
+            "en": "The GEN24 has an integrated DC switch. Add external isolation only where the project requires it.",
+            "it": "Il GEN24 integra un sezionatore DC. Aggiungere sezionamento esterno solo se richiesto dal progetto."
+          }
+        },
+        {
+          "product": null,
+          "name": {
+            "en": "String fuses / combiner arrangement",
+            "it": "Fusibili di stringa / quadro di parallelo"
+          },
+          "kind": "conditional",
+          "quantity": null,
+          "detail": {
+            "en": "Assess against the actual string arrangement; not included automatically for every kit.",
+            "it": "Da valutare secondo le stringhe effettive; non incluso automaticamente in ogni kit."
+          }
+        }
+      ]
+    },
+    {
+      "id": "monitoring",
+      "name": {
+        "en": "Optional energy metering",
+        "it": "Misura energia opzionale"
+      },
+      "items": [
+        {
+          "product": "fronius-meter-ts100",
+          "name": {
+            "en": "Fronius Smart Meter TS 100A-1",
+            "it": "Fronius Smart Meter TS 100A-1"
+          },
+          "kind": "optional",
+          "quantity": null,
+          "detail": {
+            "en": "Single-phase reference for the confirmed supply and control requirements.",
+            "it": "Riferimento monofase secondo fornitura confermata e funzioni richieste."
+          }
+        },
+        {
+          "product": null,
+          "name": {
+            "en": "Meter communication cable & termination setup",
+            "it": "Cavo dati contatore e configurazione terminazioni"
+          },
+          "kind": "conditional",
+          "quantity": null,
+          "detail": {
+            "en": "For the selected meter: suitable twisted-pair data cable; use the built-in termination facility as instructed, rather than automatically adding loose resistors.",
+            "it": "Per il contatore scelto: cavo dati a coppie intrecciate idoneo; usare la terminazione integrata secondo le istruzioni, senza aggiungere automaticamente resistenze separate."
+          }
+        }
+      ]
+    }
+  ]
+}
